@@ -1,30 +1,38 @@
 {
-  "date": "2026-11-30",
-  "updatedAt": "2026-11-30T14:14:40.358239+08:00",
+  "date": "2026-12-01",
+  "updatedAt": "2026-12-01T22:20:16.532326+08:00",
   "tasks": [
     {
       "number": 1,
-      "text": "向一位朋友做个动作"
+      "text": "在荧光森林捕捉浮动的光点"
     },
     {
       "number": 2,
-      "text": "收集30点烛火"
+      "text": "拯救一只被黑暗藤蔓困住的遥鲲"
     },
     {
       "number": 3,
-      "text": "和朋友击掌"
+      "text": "和陌生人一起坐在长凳上"
     },
     {
       "number": 4,
-      "text": "帮助翻滚捣蛋鬼"
+      "text": "帮助躲猫猫拓荒者"
     }
   ],
   "weather": {
-    "text": "天气播报：今日无碎片降落",
+    "text": "天气播报：大部分地区地区阴天多云，边陲荒漠将会有冷却碎片降落",
     "images": [
       {
-        "src": "assets/daily/36e438b8ab2bffcf5297649aef52d29ba48465bb4a77e9db0a7e6349de2314e5.jpg",
-        "source": "https://ok.166.net/gameyw-gbox/bot/205/20221110/09f9672c8f640a6070976586877cfbd4f064c933.jpg"
+        "src": "assets/daily/19c696f76c41488857995fde5702bbaa211b2603cbe45dc70888ee28b696a36d.jpg",
+        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220926/be673eb1e0fd3dcca617ab74f9cb93eece21dc08.jpg"
+      },
+      {
+        "src": "assets/daily/b5ba51c18fa34047f1623ce67431b57587b26b69e8f10ef79772f26ee836d8f7.jpg",
+        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220830/a3b9c920b2985fe4a2811634614fd5f8edebf920.jpg"
+      },
+      {
+        "src": "assets/daily/ce7f0f69a4a6071676ba31c2ba508744b15db2c2f9e087c7497434b6f0edf2c2.jpg",
+        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/94db03f650544a88830d8eb0d42b2838209f353a.jpg"
       }
     ]
   },
@@ -38,9 +46,59 @@
   },
   "details": [
     {
-      "keyword": "翻滚捣蛋鬼任务",
-      "title": "每日任务－帮助翻滚捣蛋鬼",
-      "text": "【每日任务－帮助翻滚捣蛋鬼】\n请旅人先查看接到的任务名称，然后在下方选择对应指南\n在远古码头找到翻滚捣蛋鬼　｜　翻滚捣蛋鬼在幽光山洞需要帮助\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在远古码头找到翻滚捣蛋鬼；\n2、若旅人之前已收集过该先祖，任务会显示为：翻滚捣蛋鬼在幽光山洞需要帮助",
+      "keyword": "荧光森林捕捉光点",
+      "title": "每日任务-在荧光森林捕捉浮动的光点",
+      "text": "【在荧光森林捕捉浮动的光点】\n1.进入雨林后，一路往前，前往静谧庭院\n2.直走穿过静谧庭院，即可到达荧光森林\n3.到达荧光森林，能看到天空上浮动的光点，触碰后可捕捉光点\n小精灵提醒您：\n1、旅人们收集时请万分小心，护佑心火\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图\n图片指引：\n 今日推荐：缀珠礼服20套染色穿搭参考https://ds.163.com/feed/6adf9b60446a4f1a707246c6/?utm_content=f_ma75.jl.jlctPT.top.jz9w5q&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-在荧光森林捕捉浮动的光点 ",
+      "images": [
+        {
+          "src": "assets/daily/b487f910a0d17d524e2d3e99f833ac8bda3bafd52cb7e2aae830c7b469a469fa.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/a122dac44b4f4a49337ac4c3d5d83b4172a025c1.jpg"
+        },
+        {
+          "src": "assets/daily/cd2dd76b6ded4b61094bc61ee776b783c3c2f654401750e89feea5ad50fe5fe0.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/7423905c39f2e422094cda30be7176b9433b52e7.jpg"
+        },
+        {
+          "src": "assets/daily/8e48eadbeb19cbed66d5d3f80eda1af4eb4d04e96d664804b0a4b39149f3763e.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/3329a0411babffaf0b82199cd5021e68cef4d080.jpg"
+        },
+        {
+          "src": "assets/daily/3a22f035aba8031d801bd704f686c693dae8ff3df9cdcb4a22330f607f0b03db.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20260330/9145551acd5079db91a7eb0dbee8441f9a3f78f6.jpg"
+        }
+      ]
+    },
+    {
+      "keyword": "拯救遥鲲",
+      "title": "每日任务－拯救遥鲲",
+      "text": "【每日任务－拯救遥鲲】\n任务：拯救一只被黑暗藤蔓困住的遥鲲\n位置：密林遗迹(水母图)\n步骤：密林遗迹后往前飞，一共有两处地点\n视频指南：https://ok.166.net/gameyw-gbox/bot/205/20260818/f9876205e1571bcda01172069a5c9471cc8fde24.mp4\n 今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－拯救遥鲲",
+      "images": [
+        {
+          "src": "assets/daily/b487f910a0d17d524e2d3e99f833ac8bda3bafd52cb7e2aae830c7b469a469fa.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/a122dac44b4f4a49337ac4c3d5d83b4172a025c1.jpg"
+        },
+        {
+          "src": "assets/daily/cd2dd76b6ded4b61094bc61ee776b783c3c2f654401750e89feea5ad50fe5fe0.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/7423905c39f2e422094cda30be7176b9433b52e7.jpg"
+        },
+        {
+          "src": "assets/daily/3ca3e241224ea2a4b784aaab7da9f10d23a0aa520b159e7553d7ea1b0716cb64.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/7bae6be856d3f235cbdc4b0e895d6fb209aabc45.jpg"
+        },
+        {
+          "src": "assets/daily/87b73323b4a509ca5ab3ef202cc5c06b256a2a79814b008024c52cd33fdda8c0.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/8bf47c63932203ab1af656871dc6fe258786fd7c.jpg"
+        },
+        {
+          "src": "assets/daily/5e5b2833d346963d953fb07a76ca2d49c778444a14a185498d4e81ff2e2f2a37.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20260403/8ba2f18ad96e6e3821e2c1ae470e9416f0c80f44.jpg"
+        }
+      ]
+    },
+    {
+      "keyword": "躲猫猫拓荒者任务",
+      "title": "每日任务－帮助躲猫猫拓荒者",
+      "text": "【每日任务－帮助躲猫猫拓荒者】\n请旅人先查看接到的任务名称，然后在下方选择对应指南\n在荧光森林找到躲猫猫拓荒者　｜　躲猫猫拓荒者在密林遗迹需要帮助\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在荧光森林找到躲猫猫拓荒者；\n2、若旅人之前已收集过该先祖，任务会显示为：躲猫猫拓荒者在密林遗迹需要帮助\n今日推荐：竟然还有人不知道先祖亲密度系统！点击查看https://ds.163.com/feed/69e769052286db49ab0dea0c/?utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_content=f_ma75.jl.jlctPT.default.y2ztoi&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－帮助躲猫猫拓荒者",
       "images": []
     },
     {
