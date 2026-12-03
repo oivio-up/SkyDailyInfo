@@ -22,90 +22,65 @@
 ---
 
 <!-- DAILY_TASK_START -->
-## 📅 2026年12月01日 每日任务
+## 📅 2026年12月04日 每日任务
 
-> 最后更新: 2026年12月01日 22:20:17 (北京时间)
+> 最后更新: 2026年12月04日 07:48:23 (北京时间)
 
 ### 🎯 今日旅行指南
 
 ```
 【今日旅行指南】
-1. 在荧光森林捕捉浮动的光点
-2. 拯救一只被黑暗藤蔓困住的遥鲲
-3. 和陌生人一起坐在长凳上
-4. 帮助躲猫猫拓荒者
+1. 接受一位朋友的礼物
+2. 净化10株黑暗植物
+3. 点亮一位玩家
+4. 前往禁阁重温冥想大师的回忆
 ```
 
 ### 🌤️ 天气预报
 
-天气播报：大部分地区地区阴天多云，边陲荒漠将会有冷却碎片降落
+天气播报：今日无碎片降落
 
-![天气预报](assets/daily/19c696f76c41488857995fde5702bbaa211b2603cbe45dc70888ee28b696a36d.jpg)
-
-![天气预报](assets/daily/b5ba51c18fa34047f1623ce67431b57587b26b69e8f10ef79772f26ee836d8f7.jpg)
-
-![天气预报](assets/daily/ce7f0f69a4a6071676ba31c2ba508744b15db2c2f9e087c7497434b6f0edf2c2.jpg)
+![天气预报](assets/daily/0788e49012847d24e4cc0a91c2331e8cf29de6ac0238b241feb2b9322d111d7f.jpg)
 
 
 ### 📅 本月日历
 
-![光遇日历](assets/daily/b4de724bd872559deccce26692e38ffacd6b9119fa457a4f527f512204419300.jpg)
+![光遇日历](assets/daily/6e49635c5544a3da03d3e407b6cd2a6b26e980076343c24c943c403df9b4a40d.jpg)
 
 
 ### 📖 任务详细攻略
 
 
-#### 📍 每日任务-在荧光森林捕捉浮动的光点
+#### 📍 每日任务－净化10株黑暗植物
 
-【在荧光森林捕捉浮动的光点】
-1.进入雨林后，一路往前，前往静谧庭院
-2.直走穿过静谧庭院，即可到达荧光森林
-3.到达荧光森林，能看到天空上浮动的光点，触碰后可捕捉光点
-小精灵提醒您：
-1、旅人们收集时请万分小心，护佑心火
-2、需要收集三个光点
-3、在收集过程中若光点消失，旅人可尝试重新进入地图
-图片指引：
- 今日推荐：缀珠礼服20套染色穿搭参考https://ds.163.com/feed/6adf9b60446a4f1a707246c6/?utm_content=f_ma75.jl.jlctPT.top.jz9w5q&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-在荧光森林捕捉浮动的光点
+【每日任务－净化10株黑暗植物】
+1.地点：在雨林与暮土比较容易找到
+2.净化：黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。
+ 今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－净化10株黑暗植物
 
 
-![荧光森林捕捉光点-1](assets/daily/b487f910a0d17d524e2d3e99f833ac8bda3bafd52cb7e2aae830c7b469a469fa.jpg)
-![荧光森林捕捉光点-2](assets/daily/cd2dd76b6ded4b61094bc61ee776b783c3c2f654401750e89feea5ad50fe5fe0.jpg)
-![荧光森林捕捉光点-3](assets/daily/8e48eadbeb19cbed66d5d3f80eda1af4eb4d04e96d664804b0a4b39149f3763e.jpg)
-![荧光森林捕捉光点-4](assets/daily/3a22f035aba8031d801bd704f686c693dae8ff3df9cdcb4a22330f607f0b03db.jpg)
+![净化黑暗植物-1](assets/daily/a1d2eeb42dac5e4e5b9257e9f94881efddf7c25ae6cb830dd6c8b300e91a8cba.jpg)
 
 ---
 
 
-#### 📍 每日任务－拯救遥鲲
+#### 📍 冥想大师
 
-【每日任务－拯救遥鲲】
-任务：拯救一只被黑暗藤蔓困住的遥鲲
-位置：密林遗迹(水母图)
-步骤：密林遗迹后往前飞，一共有两处地点
-视频指南：https://ok.166.net/gameyw-gbox/bot/205/20260818/f9876205e1571bcda01172069a5c9471cc8fde24.mp4
- 今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－拯救遥鲲
-
-
-![拯救遥鲲-1](assets/daily/b487f910a0d17d524e2d3e99f833ac8bda3bafd52cb7e2aae830c7b469a469fa.jpg)
-![拯救遥鲲-2](assets/daily/cd2dd76b6ded4b61094bc61ee776b783c3c2f654401750e89feea5ad50fe5fe0.jpg)
-![拯救遥鲲-3](assets/daily/3ca3e241224ea2a4b784aaab7da9f10d23a0aa520b159e7553d7ea1b0716cb64.jpg)
-![拯救遥鲲-4](assets/daily/87b73323b4a509ca5ab3ef202cc5c06b256a2a79814b008024c52cd33fdda8c0.jpg)
-![拯救遥鲲-5](assets/daily/5e5b2833d346963d953fb07a76ca2d49c778444a14a185498d4e81ff2e2f2a37.jpg)
-
----
+【禁阁·冥想大师】
+先祖位置：禁阁第四层　　　　　>>>如何前往
+详细指引：
+1.来到禁阁第四层后，飞到有残缺破屋的小岛
+2.向上看，在上方小浮石上找到石碑
+3.通过自己或小伙伴用祈祷动作点亮石碑，召唤先祖
+收集冥想大师先祖前，需要获得动作-祈祷　　　　　>>>点击查看如何获得
+视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260914/7b1e47d0da3a63a1ffa9161f2f282c4b739b77ad.mp4
+兑换图鉴：>>点击查看
+如何兑换：>>点击查看
+ 今日推荐：缀珠礼服20套染色穿搭参考https://ds.163.com/feed/6adf9b60446a4f1a707246c6/?utm_content=f_ma75.jl.jlctPT.top.jz9w5q&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=冥想大师
 
 
-#### 📍 每日任务－帮助躲猫猫拓荒者
-
-【每日任务－帮助躲猫猫拓荒者】
-请旅人先查看接到的任务名称，然后在下方选择对应指南
-在荧光森林找到躲猫猫拓荒者　｜　躲猫猫拓荒者在密林遗迹需要帮助
-小精灵提示：
-1、若旅人从未收集过该先祖，任务会显示为：在荧光森林找到躲猫猫拓荒者；
-2、若旅人之前已收集过该先祖，任务会显示为：躲猫猫拓荒者在密林遗迹需要帮助
-今日推荐：竟然还有人不知道先祖亲密度系统！点击查看https://ds.163.com/feed/69e769052286db49ab0dea0c/?utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_content=f_ma75.jl.jlctPT.default.y2ztoi&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－帮助躲猫猫拓荒者
-
+![冥想大师路线-1](assets/daily/3e1da5ef6c41bcc1781ab244aba13145ff98b76d660ad30d34baab524891831f.png)
+![冥想大师路线-2](assets/daily/46466435e61865238b4b859dbbfd57b77bc645e0c0b36225e3f0b87476f9331b.png)
 
 ---
 
@@ -120,7 +95,10 @@ https://h5.ds.163.com/v1/6ad585a083a764003172a423/?utm_content=f_ma75.jl.jlct.de
 
 ### 🎪 今日活动
 
-今日暂无特殊活动
+**老奶奶的餐桌** - 老奶奶为大家准备了点心。前往秘密花园，点燃点心，获得烛火
+- 时间: 08:00, 10:00, 12:00, 16:00, 18:00, 20:00, 22:00
+- 地点: 秘密花园
+
 
 ---
 
