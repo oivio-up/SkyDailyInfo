@@ -22,25 +22,29 @@
 ---
 
 <!-- DAILY_TASK_START -->
-## 📅 2026年12月04日 每日任务
+## 📅 2026年12月05日 每日任务
 
-> 最后更新: 2026年12月04日 20:58:55 (北京时间)
+> 最后更新: 2026年12月05日 14:03:36 (北京时间)
 
 ### 🎯 今日旅行指南
 
 ```
 【今日旅行指南】
-1. 接受一位朋友的礼物
-2. 净化10株黑暗植物
-3. 点亮一位玩家
-4. 前往禁阁重温冥想大师的回忆
+1. 在云顶浮石上冥想
+2. 掀翻5只螃蟹
+3. 向一位朋友招手
+4. 和陌生人一起坐在长凳上
 ```
 
 ### 🌤️ 天气预报
 
-天气播报：今日无碎片降落
+天气播报：大部分地区地区夜间晴朗，圆梦村将会有灼热碎片降落
 
-![天气预报](assets/daily/0788e49012847d24e4cc0a91c2331e8cf29de6ac0238b241feb2b9322d111d7f.jpg)
+![天气预报](assets/daily/5b0daa6002e23e6c36872de7ac7f7294c70b73210a1a0b95b76035c359036876.jpg)
+
+![天气预报](assets/daily/ab76bc316b3edc272ea21c36be481f2cc45a41f29f02ecaef5f944e8f24b36d6.jpg)
+
+![天气预报](assets/daily/7e7d5e36da8601dba620a7e64086959bef3dfa328474608343784eabe57fb19d.jpg)
 
 
 ### 📅 本月日历
@@ -51,36 +55,29 @@
 ### 📖 任务详细攻略
 
 
-#### 📍 每日任务－净化10株黑暗植物
+#### 📍 每日任务－在云顶浮石上冥想
 
-【每日任务－净化10株黑暗植物】
-1.地点：在雨林与暮土比较容易找到
-2.净化：黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。
- 今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－净化10株黑暗植物
+【每日任务－在云顶浮石上冥想】
+位置：云野右侧隐藏地图
+路线：进入云野后，往右进入隐藏图，前往第二个浮岛
+图文指引：
+视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260811/7d07e52aa6ab003f390ba74012886c663f8533c5.mp4
+ 今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－在云顶浮石上冥想
 
 
-![净化黑暗植物-1](assets/daily/a1d2eeb42dac5e4e5b9257e9f94881efddf7c25ae6cb830dd6c8b300e91a8cba.jpg)
+![云顶浮石冥想-1](assets/daily/4cca4e1fb542b4b31800dd791961bdcdf248632b31740a23c0f8c4ec8c698ffb.png)
+![云顶浮石冥想-2](assets/daily/4743e978cefd3e727f85940899e37fcfde78ef5acb8f6bfcd2dfefd147b008b6.png)
 
 ---
 
 
-#### 📍 冥想大师
+#### 📍 掀螃蟹攻略
 
-【禁阁·冥想大师】
-先祖位置：禁阁第四层　　　　　>>>如何前往
-详细指引：
-1.来到禁阁第四层后，飞到有残缺破屋的小岛
-2.向上看，在上方小浮石上找到石碑
-3.通过自己或小伙伴用祈祷动作点亮石碑，召唤先祖
-收集冥想大师先祖前，需要获得动作-祈祷　　　　　>>>点击查看如何获得
-视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260914/7b1e47d0da3a63a1ffa9161f2f282c4b739b77ad.mp4
-兑换图鉴：>>点击查看
-如何兑换：>>点击查看
- 今日推荐：缀珠礼服20套染色穿搭参考https://ds.163.com/feed/6adf9b60446a4f1a707246c6/?utm_content=f_ma75.jl.jlctPT.top.jz9w5q&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=冥想大师
+【掀螃蟹】
+在螃蟹周围长按角色，发出呐喊，即可掀翻周围的螃蟹哦。
+走近被掀翻的螃蟹，会出现小图标，点击就可以抓起螃蟹啦~
+ 今日推荐：沙漠绿洲的余痕斗篷染色搭配https://ds.163.com/feed/6afe793f99f09836c93906b4/?utm_content=f_ma75.jl.jlctPT.top.gnjew3&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=掀螃蟹攻略
 
-
-![冥想大师路线-1](assets/daily/3e1da5ef6c41bcc1781ab244aba13145ff98b76d660ad30d34baab524891831f.png)
-![冥想大师路线-2](assets/daily/46466435e61865238b4b859dbbfd57b77bc645e0c0b36225e3f0b87476f9331b.png)
 
 ---
 
