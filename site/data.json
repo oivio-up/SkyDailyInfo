@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-05",
-  "updatedAt": "2026-12-05T14:03:35.168040+08:00",
+  "date": "2026-12-06",
+  "updatedAt": "2026-12-06T13:52:25.836704+08:00",
   "tasks": [
     {
       "number": 1,
-      "text": "在云顶浮石上冥想"
+      "text": "在雨林的大树屋捕捉3个光点"
     },
     {
       "number": 2,
-      "text": "掀翻5只螃蟹"
+      "text": "点燃20根蜡烛"
     },
     {
       "number": 3,
-      "text": "向一位朋友招手"
+      "text": "和朋友击掌"
     },
     {
       "number": 4,
-      "text": "和陌生人一起坐在长凳上"
+      "text": "收集橙色光芒"
     }
   ],
   "weather": {
-    "text": "天气播报：大部分地区地区夜间晴朗，圆梦村将会有灼热碎片降落",
+    "text": "天气播报：大部分地区地区阴天多云，失落方舟将会有灼热碎片降落",
     "images": [
       {
-        "src": "assets/daily/5b0daa6002e23e6c36872de7ac7f7294c70b73210a1a0b95b76035c359036876.jpg",
-        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220926/ddb5d4517646aad4414b40c94671daf2eaec7782.jpg"
+        "src": "assets/daily/0445c8e3f6bdb3319620a5f637c45c67f5d824d4c15ec9b94b018cb43eb2666e.jpg",
+        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220919/a02205bc4f8fe7b09e42af43633dceaf0d672544.jpg"
       },
       {
-        "src": "assets/daily/ab76bc316b3edc272ea21c36be481f2cc45a41f29f02ecaef5f944e8f24b36d6.jpg",
-        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220830/829db7138cd0d7cdd0b54a8cecbbc2237d3da440.jpg"
+        "src": "assets/daily/696bcd88614597ab8fef68ab35828001995496be3a53224823b0b3973cb58868.jpg",
+        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220830/f5fe6ec25730803d454c3e0207a11f84788e9243.jpg"
       },
       {
-        "src": "assets/daily/7e7d5e36da8601dba620a7e64086959bef3dfa328474608343784eabe57fb19d.jpg",
-        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220824/69b5010968240ef0a63be0c6ebd9c565b1280279.jpg"
+        "src": "assets/daily/99b7cd35ea97bbbeda12070a999489577f181f86108ab96a89fcf3cecf7aeb52.jpg",
+        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/854dc8ac7d80bdc66e5644d3bfe34c52b2bf3dff.jpg"
       }
     ]
   },
@@ -46,25 +46,50 @@
   },
   "details": [
     {
-      "keyword": "云顶浮石冥想",
-      "title": "每日任务－在云顶浮石上冥想",
-      "text": "【每日任务－在云顶浮石上冥想】\n位置：云野右侧隐藏地图\n路线：进入云野后，往右进入隐藏图，前往第二个浮岛\n图文指引：\n视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260811/7d07e52aa6ab003f390ba74012886c663f8533c5.mp4\n 今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－在云顶浮石上冥想",
+      "keyword": "大树屋捕捉光点",
+      "title": "每日任务-在雨林的大树屋捕捉浮动的光点",
+      "text": "【在雨林的大树屋捕捉浮动的光点】\n1.先前往雨林大厅\n2.往右前飞，即可找到大树屋入口\n3.到达大树屋前，能看到天空上浮动的光点，触碰后可捕捉光点\n小精灵提醒您：\n1、未完成集结季季节任务的旅人们收集时请万分小心，护佑心火\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图\n图片指引：\n 今日推荐： 光崽干饭图鉴！九种类型你属于哪种？https://ds.163.com/feed/69e6189fd0179a4476925567/?utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_content=f_ma75.jl.jlctPT.default.pzzzyt&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-在雨林的大树屋捕捉浮动的光点 ",
       "images": [
         {
-          "src": "assets/daily/4cca4e1fb542b4b31800dd791961bdcdf248632b31740a23c0f8c4ec8c698ffb.png",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20211027/1101b1e9a892f4f47164cef562f465856a157e27.png"
+          "src": "assets/daily/ca59149234f82f86c2207c5885bcdc87fc49500b4d0682e4d7777e5df23186f8.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/67a1ee2892e4c9d627d89e416bcec5c733e0f7b0.jpg"
         },
         {
-          "src": "assets/daily/4743e978cefd3e727f85940899e37fcfde78ef5acb8f6bfcd2dfefd147b008b6.png",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20211109/8c2128f2a4b5f5b37be17c2c517086a918ea9013.png"
+          "src": "assets/daily/7125babcc7b55014494dc11cc95fa94d4f6535297427a8abd2565781cfd8616c.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/48770a5dcdd8ea3f75d2ebc218d52b703c263d79.jpg"
+        },
+        {
+          "src": "assets/daily/54f693f6615ef8279ac9e6fb5961343110c29c77ec2ffcd829c9b1ea14d4bb77.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20261204/333ee37b8e87911477b75fc04c10644dd4fb4260.jpg"
         }
       ]
     },
     {
-      "keyword": "掀螃蟹攻略",
-      "title": "掀螃蟹攻略",
-      "text": "【掀螃蟹】\n在螃蟹周围长按角色，发出呐喊，即可掀翻周围的螃蟹哦。\n走近被掀翻的螃蟹，会出现小图标，点击就可以抓起螃蟹啦~\n 今日推荐：沙漠绿洲的余痕斗篷染色搭配https://ds.163.com/feed/6afe793f99f09836c93906b4/?utm_content=f_ma75.jl.jlctPT.top.gnjew3&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=掀螃蟹攻略",
-      "images": []
+      "keyword": "橙色光芒",
+      "title": "每日任务－橙色光芒",
+      "text": "【每日任务－橙色光芒】\n位置：雨林三图\n指引：进入雨林三图后往左飞，找到合适的点位等待即可\n视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260719/dd6b01556e0e569e39478a219a1c9dad2b06f259.mp4\n 今日推荐：沙漠绿洲的余痕斗篷染色搭配https://ds.163.com/feed/6afe793f99f09836c93906b4/?utm_content=f_ma75.jl.jlctPT.top.gnjew3&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－橙色光芒",
+      "images": [
+        {
+          "src": "assets/daily/b487f910a0d17d524e2d3e99f833ac8bda3bafd52cb7e2aae830c7b469a469fa.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/a122dac44b4f4a49337ac4c3d5d83b4172a025c1.jpg"
+        },
+        {
+          "src": "assets/daily/cd2dd76b6ded4b61094bc61ee776b783c3c2f654401750e89feea5ad50fe5fe0.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/7423905c39f2e422094cda30be7176b9433b52e7.jpg"
+        },
+        {
+          "src": "assets/daily/3ca3e241224ea2a4b784aaab7da9f10d23a0aa520b159e7553d7ea1b0716cb64.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/7bae6be856d3f235cbdc4b0e895d6fb209aabc45.jpg"
+        },
+        {
+          "src": "assets/daily/aaab6d5a2f58e8e30838b31edbc7e0347778da5470952ea4abc139715da08db4.png",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20211104/cd73cd6824068c6822646356321b585dca54e817.png"
+        },
+        {
+          "src": "assets/daily/4a7980ce7a3439f0c59a22113ad4b12162ff3b93640d161f7719245b1df55a7a.png",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20211104/451f733ba36eda5ae2cc993a30e1b0c3dc45547f.png"
+        }
+      ]
     },
     {
       "keyword": "季节蜡烛探索指南",

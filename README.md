@@ -22,29 +22,29 @@
 ---
 
 <!-- DAILY_TASK_START -->
-## 📅 2026年12月05日 每日任务
+## 📅 2026年12月06日 每日任务
 
-> 最后更新: 2026年12月05日 14:03:36 (北京时间)
+> 最后更新: 2026年12月06日 13:52:27 (北京时间)
 
 ### 🎯 今日旅行指南
 
 ```
 【今日旅行指南】
-1. 在云顶浮石上冥想
-2. 掀翻5只螃蟹
-3. 向一位朋友招手
-4. 和陌生人一起坐在长凳上
+1. 在雨林的大树屋捕捉3个光点
+2. 点燃20根蜡烛
+3. 和朋友击掌
+4. 收集橙色光芒
 ```
 
 ### 🌤️ 天气预报
 
-天气播报：大部分地区地区夜间晴朗，圆梦村将会有灼热碎片降落
+天气播报：大部分地区地区阴天多云，失落方舟将会有灼热碎片降落
 
-![天气预报](assets/daily/5b0daa6002e23e6c36872de7ac7f7294c70b73210a1a0b95b76035c359036876.jpg)
+![天气预报](assets/daily/0445c8e3f6bdb3319620a5f637c45c67f5d824d4c15ec9b94b018cb43eb2666e.jpg)
 
-![天气预报](assets/daily/ab76bc316b3edc272ea21c36be481f2cc45a41f29f02ecaef5f944e8f24b36d6.jpg)
+![天气预报](assets/daily/696bcd88614597ab8fef68ab35828001995496be3a53224823b0b3973cb58868.jpg)
 
-![天气预报](assets/daily/7e7d5e36da8601dba620a7e64086959bef3dfa328474608343784eabe57fb19d.jpg)
+![天气预报](assets/daily/99b7cd35ea97bbbeda12070a999489577f181f86108ab96a89fcf3cecf7aeb52.jpg)
 
 
 ### 📅 本月日历
@@ -55,29 +55,41 @@
 ### 📖 任务详细攻略
 
 
-#### 📍 每日任务－在云顶浮石上冥想
+#### 📍 每日任务-在雨林的大树屋捕捉浮动的光点
 
-【每日任务－在云顶浮石上冥想】
-位置：云野右侧隐藏地图
-路线：进入云野后，往右进入隐藏图，前往第二个浮岛
-图文指引：
-视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260811/7d07e52aa6ab003f390ba74012886c663f8533c5.mp4
- 今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－在云顶浮石上冥想
+【在雨林的大树屋捕捉浮动的光点】
+1.先前往雨林大厅
+2.往右前飞，即可找到大树屋入口
+3.到达大树屋前，能看到天空上浮动的光点，触碰后可捕捉光点
+小精灵提醒您：
+1、未完成集结季季节任务的旅人们收集时请万分小心，护佑心火
+2、需要收集三个光点
+3、在收集过程中若光点消失，旅人可尝试重新进入地图
+图片指引：
+ 今日推荐： 光崽干饭图鉴！九种类型你属于哪种？https://ds.163.com/feed/69e6189fd0179a4476925567/?utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_content=f_ma75.jl.jlctPT.default.pzzzyt&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-在雨林的大树屋捕捉浮动的光点
 
 
-![云顶浮石冥想-1](assets/daily/4cca4e1fb542b4b31800dd791961bdcdf248632b31740a23c0f8c4ec8c698ffb.png)
-![云顶浮石冥想-2](assets/daily/4743e978cefd3e727f85940899e37fcfde78ef5acb8f6bfcd2dfefd147b008b6.png)
+![大树屋捕捉光点-1](assets/daily/ca59149234f82f86c2207c5885bcdc87fc49500b4d0682e4d7777e5df23186f8.jpg)
+![大树屋捕捉光点-2](assets/daily/7125babcc7b55014494dc11cc95fa94d4f6535297427a8abd2565781cfd8616c.jpg)
+![大树屋捕捉光点-3](assets/daily/54f693f6615ef8279ac9e6fb5961343110c29c77ec2ffcd829c9b1ea14d4bb77.jpg)
 
 ---
 
 
-#### 📍 掀螃蟹攻略
+#### 📍 每日任务－橙色光芒
 
-【掀螃蟹】
-在螃蟹周围长按角色，发出呐喊，即可掀翻周围的螃蟹哦。
-走近被掀翻的螃蟹，会出现小图标，点击就可以抓起螃蟹啦~
- 今日推荐：沙漠绿洲的余痕斗篷染色搭配https://ds.163.com/feed/6afe793f99f09836c93906b4/?utm_content=f_ma75.jl.jlctPT.top.gnjew3&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=掀螃蟹攻略
+【每日任务－橙色光芒】
+位置：雨林三图
+指引：进入雨林三图后往左飞，找到合适的点位等待即可
+视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260719/dd6b01556e0e569e39478a219a1c9dad2b06f259.mp4
+ 今日推荐：沙漠绿洲的余痕斗篷染色搭配https://ds.163.com/feed/6afe793f99f09836c93906b4/?utm_content=f_ma75.jl.jlctPT.top.gnjew3&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－橙色光芒
 
+
+![橙色光芒-1](assets/daily/b487f910a0d17d524e2d3e99f833ac8bda3bafd52cb7e2aae830c7b469a469fa.jpg)
+![橙色光芒-2](assets/daily/cd2dd76b6ded4b61094bc61ee776b783c3c2f654401750e89feea5ad50fe5fe0.jpg)
+![橙色光芒-3](assets/daily/3ca3e241224ea2a4b784aaab7da9f10d23a0aa520b159e7553d7ea1b0716cb64.jpg)
+![橙色光芒-4](assets/daily/aaab6d5a2f58e8e30838b31edbc7e0347778da5470952ea4abc139715da08db4.png)
+![橙色光芒-5](assets/daily/4a7980ce7a3439f0c59a22113ad4b12162ff3b93640d161f7719245b1df55a7a.png)
 
 ---
 
