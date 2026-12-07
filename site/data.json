@@ -1,38 +1,30 @@
 {
-  "date": "2026-12-06",
-  "updatedAt": "2026-12-06T13:52:25.836704+08:00",
+  "date": "2026-12-07",
+  "updatedAt": "2026-12-07T14:17:43.164725+08:00",
   "tasks": [
     {
       "number": 1,
-      "text": "在雨林的大树屋捕捉3个光点"
+      "text": "收集蓝色光芒"
     },
     {
       "number": 2,
-      "text": "点燃20根蜡烛"
+      "text": "净化10株黑暗植物"
     },
     {
       "number": 3,
-      "text": "和朋友击掌"
+      "text": "向一位朋友招手"
     },
     {
       "number": 4,
-      "text": "收集橙色光芒"
+      "text": "在霞谷追逐散落的星光"
     }
   ],
   "weather": {
-    "text": "天气播报：大部分地区地区阴天多云，失落方舟将会有灼热碎片降落",
+    "text": "天气播报：今日无碎片降落",
     "images": [
       {
-        "src": "assets/daily/0445c8e3f6bdb3319620a5f637c45c67f5d824d4c15ec9b94b018cb43eb2666e.jpg",
-        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220919/a02205bc4f8fe7b09e42af43633dceaf0d672544.jpg"
-      },
-      {
-        "src": "assets/daily/696bcd88614597ab8fef68ab35828001995496be3a53224823b0b3973cb58868.jpg",
-        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220830/f5fe6ec25730803d454c3e0207a11f84788e9243.jpg"
-      },
-      {
-        "src": "assets/daily/99b7cd35ea97bbbeda12070a999489577f181f86108ab96a89fcf3cecf7aeb52.jpg",
-        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/854dc8ac7d80bdc66e5644d3bfe34c52b2bf3dff.jpg"
+        "src": "assets/daily/786738d123af1a8767665d93c4819b11779d6609d31cf3507d29255d9e8be34b.jpg",
+        "source": "https://ok.166.net/gameyw-gbox/bot/205/20221102/2a10bf897551efe29c50589f29bd3a342db528fe.jpg"
       }
     ]
   },
@@ -46,48 +38,43 @@
   },
   "details": [
     {
-      "keyword": "大树屋捕捉光点",
-      "title": "每日任务-在雨林的大树屋捕捉浮动的光点",
-      "text": "【在雨林的大树屋捕捉浮动的光点】\n1.先前往雨林大厅\n2.往右前飞，即可找到大树屋入口\n3.到达大树屋前，能看到天空上浮动的光点，触碰后可捕捉光点\n小精灵提醒您：\n1、未完成集结季季节任务的旅人们收集时请万分小心，护佑心火\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图\n图片指引：\n 今日推荐： 光崽干饭图鉴！九种类型你属于哪种？https://ds.163.com/feed/69e6189fd0179a4476925567/?utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_content=f_ma75.jl.jlctPT.default.pzzzyt&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-在雨林的大树屋捕捉浮动的光点 ",
+      "keyword": "蓝色光芒",
+      "title": "每日任务－蓝色光芒",
+      "text": "【蓝色光芒】\n出现时机：\n1、当日的每日任务有“收集蓝色光芒”时\n2、接取了魔法季任务二时\n3、森灵日活动期间，当旅人任务解锁至“收集蓝色光芒 储备净水”时\n所在地图：霞谷溜冰场\n位置指引：进入溜冰场就可以看到蓝色光芒啦，但要注意它有时候会潜入水底哦\n 今日推荐：阔腿裤和归巢季四款斗篷搭配https://ds.163.com/feed/6b0497cd9a24a1198df8fba3/?utm_content=f_ma75.jl.jlctPT.top.fg6ywd&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－蓝色光芒",
       "images": [
         {
-          "src": "assets/daily/ca59149234f82f86c2207c5885bcdc87fc49500b4d0682e4d7777e5df23186f8.jpg",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/67a1ee2892e4c9d627d89e416bcec5c733e0f7b0.jpg"
+          "src": "assets/daily/1b83625df624b95d2d2ffbd72acdce8ddf85a1082755fa6d1f1aaca1a134246c.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220830/ee5cea421441e2048cec8224df47545395f0433f.jpg"
         },
         {
-          "src": "assets/daily/7125babcc7b55014494dc11cc95fa94d4f6535297427a8abd2565781cfd8616c.jpg",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/48770a5dcdd8ea3f75d2ebc218d52b703c263d79.jpg"
+          "src": "assets/daily/9b07749a8bd739ac1b42c3e9bfcb8f169c42b7c1ccb8a8a544207ba17f93a1db.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/42abde1c99a5fda37d0ac9d78781664573e5c9cd.jpg"
         },
         {
-          "src": "assets/daily/54f693f6615ef8279ac9e6fb5961343110c29c77ec2ffcd829c9b1ea14d4bb77.jpg",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20261204/333ee37b8e87911477b75fc04c10644dd4fb4260.jpg"
+          "src": "assets/daily/7cdda6ef370fce854d9cddba2c757846f0e4b78e66292d6928da0f116bc14790.png",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20211028/e79f01c1200fdebfee163d93701485982417fb61.png"
         }
       ]
     },
     {
-      "keyword": "橙色光芒",
-      "title": "每日任务－橙色光芒",
-      "text": "【每日任务－橙色光芒】\n位置：雨林三图\n指引：进入雨林三图后往左飞，找到合适的点位等待即可\n视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260719/dd6b01556e0e569e39478a219a1c9dad2b06f259.mp4\n 今日推荐：沙漠绿洲的余痕斗篷染色搭配https://ds.163.com/feed/6afe793f99f09836c93906b4/?utm_content=f_ma75.jl.jlctPT.top.gnjew3&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－橙色光芒",
+      "keyword": "净化黑暗植物",
+      "title": "每日任务－净化10株黑暗植物",
+      "text": "【每日任务－净化10株黑暗植物】\n1.地点：在雨林与暮土比较容易找到\n2.净化：黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。\n 今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－净化10株黑暗植物",
       "images": [
         {
-          "src": "assets/daily/b487f910a0d17d524e2d3e99f833ac8bda3bafd52cb7e2aae830c7b469a469fa.jpg",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/a122dac44b4f4a49337ac4c3d5d83b4172a025c1.jpg"
-        },
+          "src": "assets/daily/a1d2eeb42dac5e4e5b9257e9f94881efddf7c25ae6cb830dd6c8b300e91a8cba.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220213/1231e072ff8d5ce00eb09a3f60a2abc187ca1e81.jpg"
+        }
+      ]
+    },
+    {
+      "keyword": "霞谷星光",
+      "title": "每日任务－在霞谷追逐散落的星光",
+      "text": "【每日任务－在霞谷追逐散落的星光】\n位置：霞谷－溜冰场\n指引：进入霞谷后，一路滑冰进入溜冰场，星光（一颗会飞的光球）就在溜冰场里飞\n 今日推荐：竟然还有人不知道先祖亲密度系统！点击查看https://ds.163.com/feed/69e769052286db49ab0dea0c/?utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_content=f_ma75.jl.jlctPT.default.y2ztoi&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－在霞谷追逐散落的星光",
+      "images": [
         {
-          "src": "assets/daily/cd2dd76b6ded4b61094bc61ee776b783c3c2f654401750e89feea5ad50fe5fe0.jpg",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/7423905c39f2e422094cda30be7176b9433b52e7.jpg"
-        },
-        {
-          "src": "assets/daily/3ca3e241224ea2a4b784aaab7da9f10d23a0aa520b159e7553d7ea1b0716cb64.jpg",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/7bae6be856d3f235cbdc4b0e895d6fb209aabc45.jpg"
-        },
-        {
-          "src": "assets/daily/aaab6d5a2f58e8e30838b31edbc7e0347778da5470952ea4abc139715da08db4.png",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20211104/cd73cd6824068c6822646356321b585dca54e817.png"
-        },
-        {
-          "src": "assets/daily/4a7980ce7a3439f0c59a22113ad4b12162ff3b93640d161f7719245b1df55a7a.png",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20211104/451f733ba36eda5ae2cc993a30e1b0c3dc45547f.png"
+          "src": "assets/daily/f37e0a221c0641192bc83cae267ea85b04b1b2faa012f97e49caa852e273f7ae.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20261207/47ca223411dca20cd20777605b64017391cb8d52.jpg"
         }
       ]
     },
