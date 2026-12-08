@@ -22,25 +22,27 @@
 ---
 
 <!-- DAILY_TASK_START -->
-## 📅 2026年12月07日 每日任务
+## 📅 2026年12月08日 每日任务
 
-> 最后更新: 2026年12月07日 14:17:44 (北京时间)
+> 最后更新: 2026年12月08日 17:52:16 (北京时间)
 
 ### 🎯 今日旅行指南
 
 ```
 【今日旅行指南】
-1. 收集蓝色光芒
-2. 净化10株黑暗植物
-3. 向一位朋友招手
-4. 在霞谷追逐散落的星光
+1. 接受一位朋友的礼物
+2. 拾起一只螃蟹
+3. 收集30点烛火
+4. 前往暮土重温昏厥战士的回忆
 ```
 
 ### 🌤️ 天气预报
 
-天气播报：今日无碎片降落
+天气播报：大部分地区地区阴天多云，蝴蝶平原将会有冷却碎片降落
 
-![天气预报](assets/daily/786738d123af1a8767665d93c4819b11779d6609d31cf3507d29255d9e8be34b.jpg)
+![天气预报](assets/daily/ae3d1f28884dda76c293877f0e4d4618d46f749dc90b845a71e7e793e1f58147.jpg)
+
+![天气预报](assets/daily/1c4ad4c9eff7ba33ff3023613c1512e879113e4d83cce99902b4913d7cf3711c.jpg)
 
 
 ### 📅 本月日历
@@ -51,47 +53,29 @@
 ### 📖 任务详细攻略
 
 
-#### 📍 每日任务－蓝色光芒
+#### 📍 掀螃蟹攻略
 
-【蓝色光芒】
-出现时机：
-1、当日的每日任务有“收集蓝色光芒”时
-2、接取了魔法季任务二时
-3、森灵日活动期间，当旅人任务解锁至“收集蓝色光芒 储备净水”时
-所在地图：霞谷溜冰场
-位置指引：进入溜冰场就可以看到蓝色光芒啦，但要注意它有时候会潜入水底哦
- 今日推荐：阔腿裤和归巢季四款斗篷搭配https://ds.163.com/feed/6b0497cd9a24a1198df8fba3/?utm_content=f_ma75.jl.jlctPT.top.fg6ywd&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－蓝色光芒
+【掀螃蟹】
+在螃蟹周围长按角色，发出呐喊，即可掀翻周围的螃蟹哦。
+走近被掀翻的螃蟹，会出现小图标，点击就可以抓起螃蟹啦~
+ 今日推荐：沙漠绿洲的余痕斗篷染色搭配https://ds.163.com/feed/6afe793f99f09836c93906b4/?utm_content=f_ma75.jl.jlctPT.top.gnjew3&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=掀螃蟹攻略
 
-
-![蓝色光芒-1](assets/daily/1b83625df624b95d2d2ffbd72acdce8ddf85a1082755fa6d1f1aaca1a134246c.jpg)
-![蓝色光芒-2](assets/daily/9b07749a8bd739ac1b42c3e9bfcb8f169c42b7c1ccb8a8a544207ba17f93a1db.jpg)
-![蓝色光芒-3](assets/daily/7cdda6ef370fce854d9cddba2c757846f0e4b78e66292d6928da0f116bc14790.png)
 
 ---
 
 
-#### 📍 每日任务－净化10株黑暗植物
+#### 📍 暮土-昏厥战士
 
-【每日任务－净化10株黑暗植物】
-1.地点：在雨林与暮土比较容易找到
-2.净化：黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。
- 今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－净化10株黑暗植物
-
-
-![净化黑暗植物-1](assets/daily/a1d2eeb42dac5e4e5b9257e9f94881efddf7c25ae6cb830dd6c8b300e91a8cba.jpg)
-
----
+【暮土·昏厥战士】
+先祖位置：穿过暮土风暴，降落后寻找一根倾斜的柱子，先祖在柱子周围等候~
+小精灵提醒旅人：若在指南位置找不到先祖，有可能是因为其他旅人正在收集，可重新进入地图再试试看～
+视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260819/4cb03c31a64ff4e10c115d078d764b2db37547ee.mp4
+兑换图鉴：
+ 今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=暮土-昏厥战士
 
 
-#### 📍 每日任务－在霞谷追逐散落的星光
-
-【每日任务－在霞谷追逐散落的星光】
-位置：霞谷－溜冰场
-指引：进入霞谷后，一路滑冰进入溜冰场，星光（一颗会飞的光球）就在溜冰场里飞
- 今日推荐：竟然还有人不知道先祖亲密度系统！点击查看https://ds.163.com/feed/69e769052286db49ab0dea0c/?utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_content=f_ma75.jl.jlctPT.default.y2ztoi&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－在霞谷追逐散落的星光
-
-
-![霞谷星光-1](assets/daily/f37e0a221c0641192bc83cae267ea85b04b1b2faa012f97e49caa852e273f7ae.jpg)
+![昏厥战士路线-1](assets/daily/d5f01474f5472869f913683efdaa9ca3f9c202b104eb259b88181305f68dee55.jpg)
+![昏厥战士路线-2](assets/daily/2af8ef5980afe4194b368fc805485d76a173014edb919e1b348c8234570487c0.png)
 
 ---
 
