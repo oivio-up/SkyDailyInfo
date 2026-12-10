@@ -22,25 +22,25 @@
 ---
 
 <!-- DAILY_TASK_START -->
-## 📅 2026年12月09日 每日任务
+## 📅 2026年12月10日 每日任务
 
-> 最后更新: 2026年12月09日 17:43:02 (北京时间)
+> 最后更新: 2026年12月10日 21:01:36 (北京时间)
 
 ### 🎯 今日旅行指南
 
 ```
 【今日旅行指南】
-1. 净化10株黑暗植物
-2. 在荧光小菇旁回复能量
-3. 掀翻5只螃蟹
-4. 在禁阁的庇护所中捕捉3个光点
+1. 点亮一位玩家
+2. 点燃20根蜡烛
+3. 收集30点烛火
+4. 前往云野重温辛劳码头工的回忆
 ```
 
 ### 🌤️ 天气预报
 
 天气播报：今日无碎片降落
 
-![天气预报](assets/daily/0788e49012847d24e4cc0a91c2331e8cf29de6ac0238b241feb2b9322d111d7f.jpg)
+![天气预报](assets/daily/36e438b8ab2bffcf5297649aef52d29ba48465bb4a77e9db0a7e6349de2314e5.jpg)
 
 
 ### 📅 本月日历
@@ -51,63 +51,26 @@
 ### 📖 任务详细攻略
 
 
-#### 📍 每日任务－净化10株黑暗植物
+#### 📍 云野-辛劳码头工
 
-【每日任务－净化10株黑暗植物】
-1.地点：在雨林与暮土比较容易找到
-2.净化：黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。
- 今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－净化10株黑暗植物
-
-
-![净化黑暗植物-1](assets/daily/a1d2eeb42dac5e4e5b9257e9f94881efddf7c25ae6cb830dd6c8b300e91a8cba.jpg)
-
----
-
-
-#### 📍 荧光小菇
-
-【荧光小菇】
-小贴士：旅人们跳到荧光小菇上可补充能量
-(能量几乎消耗完时再跳上去会更容易完成每日任务哦)
-地点：荧光小菇是生长在雨林的植物。
-特性：荧光小菇呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。
- 今日推荐：缀珠礼服20套染色穿搭参考https://ds.163.com/feed/6adf9b60446a4f1a707246c6/?utm_content=f_ma75.jl.jlctPT.top.jz9w5q&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=荧光小菇
+【云野·辛劳码头工】
+先祖位置：
+1、穿过云野大厅，飞过风洞
+2、站在蝴蝶平原上，左边的大山之间有一个入口
+3、从入口进入幽光山洞，进入幽光山洞后找到隐藏入口
+4、先祖就在隐藏入口里面。
+幽光山洞需要先解锁 2个晨岛先祖 和 3个云野先祖 才能进入
+　　　　　　　　　　　　　　　　　　>>>晨岛常驻先祖
+　　　　　　　　　　　　　　　　　　>>>云野常驻先祖
+进入幽光山洞中的隐藏门需要先收集1位雨林先祖才能进入
+　　　　　　　　　　　　　　　　　　>>>雨林常驻先祖
+视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260608/5ca445d40b250d2a0f546dfef60bec157f9bed32.mp4
+兑换图鉴：
+ 今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=云野-辛劳码头工
 
 
-![荧光小菇-1](assets/daily/147bcbe5c9be71e5ae7b40c8e83a8e312a6a268bae0b8c5ae84f3df1032018ea.png)
-
----
-
-
-#### 📍 掀螃蟹攻略
-
-【掀螃蟹】
-在螃蟹周围长按角色，发出呐喊，即可掀翻周围的螃蟹哦。
-走近被掀翻的螃蟹，会出现小图标，点击就可以抓起螃蟹啦~
- 今日推荐：沙漠绿洲的余痕斗篷染色搭配https://ds.163.com/feed/6afe793f99f09836c93906b4/?utm_content=f_ma75.jl.jlctPT.top.gnjew3&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=掀螃蟹攻略
-
-
----
-
-
-#### 📍 每日任务-在禁阁的庇护所中捕捉浮动的光点
-
-【在禁阁的庇护所中捕捉浮动的光点】
-1、前往禁阁大厅，进入庇护所
-2、进入庇护所后往前走，浮动的光点就在前方飞
-3、触碰后可捕捉光点
-小精灵提醒您：
-1、进入庇护前所需要收集一位禁阁常驻先祖
-2、需要收集三个光点
-3、在收集过程中若光点消失，旅人可尝试重新进入地图
-图片指引：
-视频攻略：
-https://ok.166.net/gameyw-gbox/bot/205/20260602/919392b7a3b7551d676e57f0601985813868d58a.mp4
-今日推荐：在禁阁的庇护所中捕捉浮动的光点-视频指引https://ds.163.com/feed/6972cce3d085d23f35829c38?utm_content=f_ma75.jl.jlctPT.default.a146im&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-在禁阁的庇护所中捕捉浮动的光点
-
-
-![庇护所捕捉光点-1](assets/daily/a85f2cb45157be8b9712aa7ecbd8ed6a36018f260f15d038a33be96f34294239.jpg)
-![庇护所捕捉光点-2](assets/daily/3dfa7a51250aacb44ea3a2f984f130fb1d4a876a01d4c85ce3c420299e8b4af5.png)
+![辛劳码头工路线-1](assets/daily/37b93ed61c3e4bf0eddaf041dcdeb7707af2a1a0f74221eeca1363fc3ef1717e.png)
+![辛劳码头工路线-2](assets/daily/190ebaab0f72a1b0a4e3e9b22f6e9f1f8e7262541593948cc1a4180f6d2e57ad.png)
 
 ---
 
