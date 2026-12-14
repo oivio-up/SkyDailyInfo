@@ -1,42 +1,30 @@
 {
-  "date": "2026-12-13",
-  "updatedAt": "2026-12-13T19:43:59.524990+08:00",
+  "date": "2026-12-14",
+  "updatedAt": "2026-12-14T20:29:34.635609+08:00",
   "tasks": [
     {
       "number": 1,
-      "text": "在水母上回复能量"
+      "text": "和朋友击掌"
     },
     {
       "number": 2,
-      "text": "在荧光小菇旁回复能量"
+      "text": "向一位朋友做个动作"
     },
     {
       "number": 3,
-      "text": "向一位玩家招手"
+      "text": "接受一位朋友的礼物"
     },
     {
       "number": 4,
-      "text": "帮助焦虑渔夫"
+      "text": "前往禁阁重温智慧长者的回忆"
     }
   ],
   "weather": {
-    "text": "天气播报：大部分地区地区阴天多云，圣岛将会有灼热碎片降落",
+    "text": "天气播报：今日无碎片降落",
     "images": [
       {
-        "src": "assets/daily/9891340a8b115dde2d8cd22a8206b2f4279e195fa36d5471070c3a866b4c2a80.jpg",
-        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220926/3b9ba0c28bc1475318594364f8bc9abd459177c6.jpg"
-      },
-      {
-        "src": "assets/daily/7288f876f317adeb67b8c249cc5dbb4009fbfc1ea9b17af830f0cfaee0e58893.jpg",
-        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/7eb7da8ebdaedec9d1c02045a79081487424daab.jpg"
-      },
-      {
-        "src": "assets/daily/9aed9befbc57e44f1014f765df524c9e719aae07480a6ebd4dd1282076efa681.jpg",
-        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/8ad3cf89e9d1914e2c029acbef579fca80fd2830.jpg"
-      },
-      {
-        "src": "assets/daily/3960eea40a131203663f8f63a8ffd58073258574c9eaf5e7eee9a36f774d8af7.jpg",
-        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/45550c764ba6f31572e2c992663dfa4f881734bd.jpg"
+        "src": "assets/daily/0788e49012847d24e4cc0a91c2331e8cf29de6ac0238b241feb2b9322d111d7f.jpg",
+        "source": "https://ok.166.net/gameyw-gbox/bot/205/20221030/45a836fd53a01f0049d6df0007d24e4447a963c2.jpg"
       }
     ]
   },
@@ -50,35 +38,20 @@
   },
   "details": [
     {
-      "keyword": "水母位置",
-      "title": "每日任务·在水母上恢复能量",
-      "text": "【每日任务－在水母上恢复能量】\n位置：密林遗迹(水母图)\n步骤：密林遗迹后往前飞，来到终点图前的雨亭，点亮蜡烛即可召唤出一排水母\n注意：几乎消耗完能量后再跳上水母会更容易完成任务哦\n 今日推荐：阔腿裤和归巢季四款斗篷搭配https://ds.163.com/feed/6b0497cd9a24a1198df8fba3/?utm_content=f_ma75.jl.jlctPT.top.fg6ywd&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务·在水母上恢复能量",
+      "keyword": "智慧长者路线",
+      "title": "智慧长者路线",
+      "text": "【归属季·智慧长者路线】\n先祖位置：禁阁·档案阁\n2、若在图示位置找不到先祖，有可能是因为其他旅人正在收集，可重新进入地图再试试看～\n 今日推荐：时尚蓬松外套，8套穿搭参考https://ds.163.com/feed/6b1072b641ead96191ad12f9/?utm_content=f_ma75.jl.jlctPT.top.51x5bx&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=智慧长者路线",
       "images": [
         {
-          "src": "assets/daily/20ab602b08dc7bbc7543ab9722ee19e18399a0dd0b5587adf7124559fa82a2cd.png",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20211110/973e483f3a28f7d3f9b909abcec21529964dace9.png"
-        },
-        {
-          "src": "assets/daily/4c6c0134eed11351ab03141b2daf425342114c7fa8ba18479c9e93a5255485b8.png",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20211110/a4221cf497a4dfd6006b94d4b801087a8fc51009.png"
+          "src": "assets/daily/0e11b963d24e204c82e31e9f9ef719099c922dceb506736a3d986e9755ac338a.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20241019/fe0723620e0f0f2aa5e3fd550bed68b3bec030d6.jpg"
         }
       ]
     },
     {
-      "keyword": "荧光小菇",
-      "title": "荧光小菇",
-      "text": "【荧光小菇】\n小贴士：旅人们跳到荧光小菇上可补充能量\n(能量几乎消耗完时再跳上去会更容易完成每日任务哦)\n地点：荧光小菇是生长在雨林的植物。\n特性：荧光小菇呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。\n 今日推荐：缀珠礼服20套染色穿搭参考https://ds.163.com/feed/6adf9b60446a4f1a707246c6/?utm_content=f_ma75.jl.jlctPT.top.jz9w5q&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=荧光小菇",
-      "images": [
-        {
-          "src": "assets/daily/147bcbe5c9be71e5ae7b40c8e83a8e312a6a268bae0b8c5ae84f3df1032018ea.png",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20211205/799988a2425b13ce77b2dbd34944e1bebe50c5ba.png"
-        }
-      ]
-    },
-    {
-      "keyword": "焦虑渔夫任务",
-      "title": "每日任务－帮助焦虑渔夫",
-      "text": "【每日任务－帮助焦虑渔夫】\n请旅人先查看接到的任务名称，然后在下方选择对应指南\n在藏宝岛礁找到焦虑渔夫　｜　焦虑渔夫在藏宝岛礁需要帮助\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在藏宝岛礁找到焦虑渔夫；\n2、若旅人之前已收集过该先祖，任务会显示为：焦虑渔夫在藏宝岛礁需要帮助\n 今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－帮助焦虑渔夫",
+      "keyword": "季节蜡烛探索指南",
+      "title": "季节蜡烛探索指南",
+      "text": "https://h5.ds.163.com/v1/6ad585a083a764003172a423/?utm_content=f_ma75.jl.jlct.default.9v9w70&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be",
       "images": []
     }
   ],
