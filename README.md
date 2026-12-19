@@ -22,77 +22,64 @@
 ---
 
 <!-- DAILY_TASK_START -->
-## 📅 2026年12月18日 每日任务
+## 📅 2026年12月19日 每日任务
 
-> 最后更新: 2026年12月18日 11:58:13 (北京时间)
+> 最后更新: 2026年12月19日 11:54:04 (北京时间)
 
 ### 🎯 今日旅行指南
 
 ```
 【今日旅行指南】
-1. 点燃20根蜡烛
-2. 在荧光小菇旁回复能量
-3. 掀翻5只螃蟹
-4. 前往暮土重温昏厥战士的回忆
+1. 在禁阁第二层冥想
+2. 收集30点烛火
+3. 在水母上回复能量
+4. 和陌生人一起坐在长凳上
 ```
 
 ### 🌤️ 天气预报
 
-天气播报：今日将会有灼热碎片坠落在云顶浮石
+天气播报：今日无碎片降落
 
-![天气预报](assets/daily/746438fc0c3d2ac43bad138497d40059147678c88b8df1cf5c15f3ad5180435d.jpg)
-
-![天气预报](assets/daily/7288f876f317adeb67b8c249cc5dbb4009fbfc1ea9b17af830f0cfaee0e58893.jpg)
-
-![天气预报](assets/daily/82001463bff77ab170262554a253fea3493b0464ca6f944c3190274ce55a8abb.jpg)
+![天气预报](assets/daily/0788e49012847d24e4cc0a91c2331e8cf29de6ac0238b241feb2b9322d111d7f.jpg)
 
 
 ### 📅 本月日历
 
-![光遇日历](assets/daily/cbc457ccd8e6e840c0a615202026fd856aac74ae612f3a36357e6c073b10daa0.png)
+![光遇日历](assets/daily/b110568e514ea4a336f75c08a18f8b65d59086ec80fbe875e77c13ac0b1e2242.jpg)
 
 
 ### 📖 任务详细攻略
 
 
-#### 📍 荧光小菇
+#### 📍 在禁阁第二层冥想
 
-【荧光小菇】
-小贴士：旅人们跳到荧光小菇上可补充能量
-(能量几乎消耗完时再跳上去会更容易完成每日任务哦)
-地点：荧光小菇是生长在雨林的植物。
-特性：荧光小菇呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。
- 今日推荐：缀珠礼服20套染色穿搭参考https://ds.163.com/feed/6adf9b60446a4f1a707246c6/?utm_content=f_ma75.jl.jlctPT.top.jz9w5q&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=荧光小菇
-
-
-![荧光小菇-1](assets/daily/147bcbe5c9be71e5ae7b40c8e83a8e312a6a268bae0b8c5ae84f3df1032018ea.png)
-
----
+【每日任务－在禁阁第二层冥想】
+位置：禁阁－禁阁二层
+指引：
+进入禁阁后，往前走，通过机关电梯一路向上
+视频指引：
+https://ok.166.net/gameyw-gbox/bot/205/20260722/67631bde6eb6480f54ffa25bad3023e215ae511e.mp4
+ 今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=在禁阁第二层冥想
 
 
-#### 📍 掀螃蟹攻略
-
-【掀螃蟹】
-在螃蟹周围长按角色，发出呐喊，即可掀翻周围的螃蟹哦。
-走近被掀翻的螃蟹，会出现小图标，点击就可以抓起螃蟹啦~
- 今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=掀螃蟹攻略
-
+![禁阁二层冥想-1](assets/daily/a7be00338373f6ee951f5ffb5fe15c7fff16e05db0e3696edd142a98d33e3644.jpg)
+![禁阁二层冥想-2](assets/daily/fc0612a709d4d337b69b8267bdfe095248e7f7cf5490a90b4692e72fdec20af5.jpg)
+![禁阁二层冥想-3](assets/daily/b1d44a076939ac1f89bf413fe42e023a51f9ca7f5cb8cdcf4be26dc72960583e.jpg)
 
 ---
 
 
-#### 📍 暮土-昏厥战士
+#### 📍 每日任务·在水母上恢复能量
 
-【暮土·昏厥战士】
-先祖位置：穿过暮土风暴，降落后寻找一根倾斜的柱子，先祖在柱子周围等候~
-小精灵提醒旅人：若在指南位置找不到先祖，有可能是因为其他旅人正在收集，可重新进入地图再试试看～
-视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260819/4cb03c31a64ff4e10c115d078d764b2db37547ee.mp4
-兑换图鉴：
- 今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=暮土-昏厥战士
+【每日任务－在水母上恢复能量】
+位置：密林遗迹(水母图)
+步骤：密林遗迹后往前飞，来到终点图前的雨亭，点亮蜡烛即可召唤出一排水母
+注意：几乎消耗完能量后再跳上水母会更容易完成任务哦
+ 今日推荐：阔腿裤和归巢季四款斗篷搭配https://ds.163.com/feed/6b0497cd9a24a1198df8fba3/?utm_content=f_ma75.jl.jlctPT.top.fg6ywd&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务·在水母上恢复能量
 
 
-![昏厥战士路线-1](assets/daily/d5f01474f5472869f913683efdaa9ca3f9c202b104eb259b88181305f68dee55.jpg)
-![昏厥战士路线-2](assets/daily/2af8ef5980afe4194b368fc805485d76a173014edb919e1b348c8234570487c0.png)
+![水母位置-1](assets/daily/20ab602b08dc7bbc7543ab9722ee19e18399a0dd0b5587adf7124559fa82a2cd.png)
+![水母位置-2](assets/daily/4c6c0134eed11351ab03141b2daf425342114c7fa8ba18479c9e93a5255485b8.png)
 
 ---
 
