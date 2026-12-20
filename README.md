@@ -22,25 +22,35 @@
 ---
 
 <!-- DAILY_TASK_START -->
-## 📅 2026年12月19日 每日任务
+## 📅 2026年12月20日 每日任务
 
-> 最后更新: 2026年12月19日 11:54:04 (北京时间)
+> 最后更新: 2026年12月20日 11:42:09 (北京时间)
 
 ### 🎯 今日旅行指南
 
 ```
 【今日旅行指南】
-1. 在禁阁第二层冥想
-2. 收集30点烛火
-3. 在水母上回复能量
-4. 和陌生人一起坐在长凳上
+1. 与蝴蝶在蝴蝶平原中一起飞翔
+2. 在荧光小菇旁回复能量
+3. 向一位玩家招手
+4. 帮助光之低语者
 ```
 
 ### 🌤️ 天气预报
 
-天气播报：今日无碎片降落
+天气播报：今日将会有灼热碎片坠落在雪隐峰
 
-![天气预报](assets/daily/0788e49012847d24e4cc0a91c2331e8cf29de6ac0238b241feb2b9322d111d7f.jpg)
+![天气预报](assets/daily/3f79d6c68d36852f80d2bbedb26f9d6dfd7078c54133ee0636124646929e67c5.jpg)
+
+![天气预报](assets/daily/ab76bc316b3edc272ea21c36be481f2cc45a41f29f02ecaef5f944e8f24b36d6.jpg)
+
+![天气预报](assets/daily/2465048759cf97f69d9ab3f84ccea18f733d38e2ef9e4c6529f205904ae68121.jpg)
+
+![天气预报](assets/daily/3ea875d9832d76815ca9e3bd61cfaf6db3077c3ee1fea9e9098285d02a4a520c.jpg)
+
+![天气预报](assets/daily/400ab1e0ef8bdff590f16d7ad6bff22f9c0dd08c9874e819c4adc52d57f88672.jpg)
+
+![天气预报](assets/daily/967c499969eb5dba2482c23e12994c5e1a230fa781b8eeef6c37fbc2ce6736d1.jpg)
 
 
 ### 📅 本月日历
@@ -51,35 +61,53 @@
 ### 📖 任务详细攻略
 
 
-#### 📍 在禁阁第二层冥想
+#### 📍 每日任务-与蝴蝶在蝴蝶平原中一起飞翔
 
-【每日任务－在禁阁第二层冥想】
-位置：禁阁－禁阁二层
+【与蝴蝶在蝴蝶平原中一起飞翔】
+位置：云野－蝴蝶平原
 指引：
-进入禁阁后，往前走，通过机关电梯一路向上
-视频指引：
-https://ok.166.net/gameyw-gbox/bot/205/20260722/67631bde6eb6480f54ffa25bad3023e215ae511e.mp4
- 今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=在禁阁第二层冥想
+1、先前往云野大厅
+2、向前方一直飞穿过云层抵达蝴蝶平原
+3、在蝴蝶平原上与蝴蝶一起飞翔一段时间
+4、任务栏的进度条满后即可完成任务
+1、需要同时满足在蝴蝶平原上、与蝴蝶一起飞翔这两个条件才会累计任务进度
+2、任务未完成可以尝试多飞一会哦~
+视频攻略：
+https://ok.166.net/gameyw-gbox/bot/205/20260723/6766edca82263e2372a126cf5197d0a5372121db.mp4
+ 今日推荐：时尚蓬松外套，8套穿搭参考https://ds.163.com/feed/6b1072b641ead96191ad12f9/?utm_content=f_ma75.jl.jlctPT.top.51x5bx&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-与蝴蝶在蝴蝶平原中一起飞翔
 
 
-![禁阁二层冥想-1](assets/daily/a7be00338373f6ee951f5ffb5fe15c7fff16e05db0e3696edd142a98d33e3644.jpg)
-![禁阁二层冥想-2](assets/daily/fc0612a709d4d337b69b8267bdfe095248e7f7cf5490a90b4692e72fdec20af5.jpg)
-![禁阁二层冥想-3](assets/daily/b1d44a076939ac1f89bf413fe42e023a51f9ca7f5cb8cdcf4be26dc72960583e.jpg)
+![与蝴蝶在蝴蝶平原一起飞-1](assets/daily/1c4ad4c9eff7ba33ff3023613c1512e879113e4d83cce99902b4913d7cf3711c.jpg)
+![与蝴蝶在蝴蝶平原一起飞-2](assets/daily/0e7038c448b550b111de946eff81e431178d79912f5e5671c6f357117bf507da.jpg)
 
 ---
 
 
-#### 📍 每日任务·在水母上恢复能量
+#### 📍 荧光小菇
 
-【每日任务－在水母上恢复能量】
-位置：密林遗迹(水母图)
-步骤：密林遗迹后往前飞，来到终点图前的雨亭，点亮蜡烛即可召唤出一排水母
-注意：几乎消耗完能量后再跳上水母会更容易完成任务哦
- 今日推荐：阔腿裤和归巢季四款斗篷搭配https://ds.163.com/feed/6b0497cd9a24a1198df8fba3/?utm_content=f_ma75.jl.jlctPT.top.fg6ywd&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务·在水母上恢复能量
+【荧光小菇】
+小贴士：旅人们跳到荧光小菇上可补充能量
+(能量几乎消耗完时再跳上去会更容易完成每日任务哦)
+地点：荧光小菇是生长在雨林的植物。
+特性：荧光小菇呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。
+ 今日推荐：缀珠礼服20套染色穿搭参考https://ds.163.com/feed/6adf9b60446a4f1a707246c6/?utm_content=f_ma75.jl.jlctPT.top.jz9w5q&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=荧光小菇
 
 
-![水母位置-1](assets/daily/20ab602b08dc7bbc7543ab9722ee19e18399a0dd0b5587adf7124559fa82a2cd.png)
-![水母位置-2](assets/daily/4c6c0134eed11351ab03141b2daf425342114c7fa8ba18479c9e93a5255485b8.png)
+![荧光小菇-1](assets/daily/147bcbe5c9be71e5ae7b40c8e83a8e312a6a268bae0b8c5ae84f3df1032018ea.png)
+
+---
+
+
+#### 📍 每日任务-帮助光之低语者
+
+【每日任务－帮助光之低语者】
+请旅人先查看接到的任务名称，然后在下方选择对应指南
+在风行网道找到光之低语者　｜　光之低语者在云顶浮石需要帮助
+小精灵提示：
+1、若旅人从未收集过该先祖，任务会显示为：在风行网道找到光之低语者；
+2、若旅人之前已收集过该先祖，任务会显示为：光之低语者在云顶浮石需要帮助
+ 今日推荐：珍珠村的两种新玩法你都解锁了吗？https://ds.163.com/feed/6b10ec5f7e55247b7d8702b4/?utm_content=f_ma75.jl.jlctPT.top.yjxppx&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-帮助光之低语者
+
 
 ---
 
