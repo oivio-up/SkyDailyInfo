@@ -22,25 +22,25 @@
 ---
 
 <!-- DAILY_TASK_START -->
-## 📅 2026年12月21日 每日任务
+## 📅 2026年12月22日 每日任务
 
-> 最后更新: 2026年12月21日 11:59:28 (北京时间)
+> 最后更新: 2026年12月22日 13:36:39 (北京时间)
 
 ### 🎯 今日旅行指南
 
 ```
 【今日旅行指南】
-1. 向一位朋友做个动作
-2. 拾起一只螃蟹
-3. 净化10株黑暗植物
-4. 前往雨林重温挑衅艺人的回忆
+1. 在圆梦村的温泉休息一下
+2. 收集30点烛火
+3. 向一位朋友招手
+4. 帮助健忘说书人
 ```
 
 ### 🌤️ 天气预报
 
 天气播报：今日无碎片降落
 
-![天气预报](assets/daily/e3610120e39f1752b2c247d3aa8336e301b850fd374ca3d1842580c96d5ee785.jpg)
+![天气预报](assets/daily/786738d123af1a8767665d93c4819b11779d6609d31cf3507d29255d9e8be34b.jpg)
 
 
 ### 📅 本月日历
@@ -51,44 +51,36 @@
 ### 📖 任务详细攻略
 
 
-#### 📍 掀螃蟹攻略
+#### 📍 每日任务-在圆梦村的温泉休息一下
 
-【掀螃蟹】
-在螃蟹周围长按角色，发出呐喊，即可掀翻周围的螃蟹哦。
-走近被掀翻的螃蟹，会出现小图标，点击就可以抓起螃蟹啦~
- 今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=掀螃蟹攻略
-
-
----
-
-
-#### 📍 每日任务－净化10株黑暗植物
-
-【每日任务－净化10株黑暗植物】
-1.地点：在雨林与暮土比较容易找到
-2.净化：黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。
- 今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－净化10株黑暗植物
-
-
-![净化黑暗植物-1](assets/daily/a1d2eeb42dac5e4e5b9257e9f94881efddf7c25ae6cb830dd6c8b300e91a8cba.jpg)
-
----
-
-
-#### 📍 挑衅艺人路线
-
-【先祖-挑衅艺人】
-位置：雨林－荧光森林
+【每日任务-在圆梦村的温泉休息一下】
+位置：霞谷-圆梦村
 指引：
-1.进入雨林后，一路往前，前往静谧庭院
-2.直走穿过静谧庭院，即可到达荧光森林
-视频指引：
-https://ok.166.net/gameyw-gbox/bot/205/20231104/ef8080080e3675665cc1f0a49b271eb321ebad15.mp4
-2、若在指南位置找不到先祖，有可能是因为其他旅人正在收集，可重新进入地图再试试看～
- 今日推荐：珍珠季水手服穿搭推荐https://ds.163.com/feed/6adc445c41ead961916265bd/?utm_content=f_ma75.jl.jlctPT.top.vvmmbt&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=挑衅艺人路线
+1.先前往霞谷大厅
+2.往右飞，找到圆梦村入口
+3.进入圆梦村后，前往右上方的山峰，温泉就在此处
+4.在温泉处稍作休息，待任务进度条满即可
+视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260615/78bf6e76018df91fafc02eaa56786b902a415226.mp4
+ 今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-在圆梦村的温泉休息一下
 
 
-![挑衅艺人路线-1](assets/daily/388634a94ee170807b9fa882980bf45363444f2b98757f1fcff70331cbc8ad4c.jpg)
+![圆梦村温泉休息-1](assets/daily/ab76bc316b3edc272ea21c36be481f2cc45a41f29f02ecaef5f944e8f24b36d6.jpg)
+![圆梦村温泉休息-2](assets/daily/3dadeeb1a52382355a22d0beb51aa2a90cc80729ed7576ee2870adf3f8d283b9.jpg)
+![圆梦村温泉休息-3](assets/daily/e62ac35aceb691fc5c6fcfb9767efd530db37d1b246c954ba4dab9158754c2d8.jpg)
+
+---
+
+
+#### 📍 每日任务－帮助健忘说书人
+
+【每日任务－帮助健忘说书人】
+请旅人先查看接到的任务名称，然后在下方选择对应指南
+在圆梦村剧场找到健忘说书人　｜　健忘说书人在圆梦村需要帮忙
+小精灵提示：
+1、若旅人从未收集过该先祖，任务会显示为：在圆梦村剧场找到健忘说书人；
+2、若旅人之前已收集过该先祖，任务会显示为：健忘说书人在在圆梦村需要帮忙
+ 今日推荐：珍珠季水手服穿搭推荐https://ds.163.com/feed/6adc445c41ead961916265bd/?utm_content=f_ma75.jl.jlctPT.top.vvmmbt&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－帮助健忘说书人
+
 
 ---
 
