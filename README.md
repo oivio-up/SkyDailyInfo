@@ -22,25 +22,29 @@
 ---
 
 <!-- DAILY_TASK_START -->
-## 📅 2026年12月24日 每日任务
+## 📅 2026年12月25日 每日任务
 
-> 最后更新: 2026年12月24日 12:55:14 (北京时间)
+> 最后更新: 2026年12月25日 12:41:30 (北京时间)
 
 ### 🎯 今日旅行指南
 
 ```
 【今日旅行指南】
-1. 向一位玩家鞠躬
-2. 点燃20根蜡烛
-3. 净化10株黑暗植物
-4. 在水母上回复能量
+1. 在蝴蝶平原的神坛旁冥想
+2. 向一位朋友招手
+3. 在荧光小菇旁回复能量
+4. 和陌生人一起坐在长凳上
 ```
 
 ### 🌤️ 天气预报
 
-天气播报：今日无碎片降落
+天气播报：今日将会有灼热碎片坠落在圆梦村
 
-![天气预报](assets/daily/0788e49012847d24e4cc0a91c2331e8cf29de6ac0238b241feb2b9322d111d7f.jpg)
+![天气预报](assets/daily/5b0daa6002e23e6c36872de7ac7f7294c70b73210a1a0b95b76035c359036876.jpg)
+
+![天气预报](assets/daily/ab76bc316b3edc272ea21c36be481f2cc45a41f29f02ecaef5f944e8f24b36d6.jpg)
+
+![天气预报](assets/daily/7e7d5e36da8601dba620a7e64086959bef3dfa328474608343784eabe57fb19d.jpg)
 
 
 ### 📅 本月日历
@@ -51,30 +55,31 @@
 ### 📖 任务详细攻略
 
 
-#### 📍 每日任务－净化10株黑暗植物
+#### 📍 每日任务－在蝴蝶平原冥想
 
-【每日任务－净化10株黑暗植物】
-1.地点：在雨林与暮土比较容易找到
-2.净化：黑暗植物大小不一，旅人们可以举着蜡烛靠近，在火光的持续灼烧下黑暗植物会被清除。
- 今日推荐：这应该是云巢唯一一个会下班的先祖吧https://ds.163.com/feed/6b02ccc218a5e875e22b09c2/?utm_content=f_ma75.jl.jlctPT.top.d5bnsr&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－净化10株黑暗植物
+【每日任务－在蝴蝶平原冥想】
+任务：在蝴蝶平原冥想
+位置：在云野－蝴蝶平原
+步骤：进入云野大厅后往下飞下即是蝴蝶平原，着陆后往前方跑即可看到
+ 今日推荐：阔腿裤和归巢季四款斗篷搭配https://ds.163.com/feed/6b0497cd9a24a1198df8fba3/?utm_content=f_ma75.jl.jlctPT.top.fg6ywd&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－在蝴蝶平原冥想
 
 
-![净化黑暗植物-1](assets/daily/a1d2eeb42dac5e4e5b9257e9f94881efddf7c25ae6cb830dd6c8b300e91a8cba.jpg)
+![蝴蝶平原冥想-1](assets/daily/1d5849933312f908654aa186c0f6f34b896fed3b3e0d855840c292f7ac1f0b7e.png)
 
 ---
 
 
-#### 📍 每日任务·在水母上恢复能量
+#### 📍 荧光小菇
 
-【每日任务－在水母上恢复能量】
-位置：密林遗迹(水母图)
-步骤：密林遗迹后往前飞，来到终点图前的雨亭，点亮蜡烛即可召唤出一排水母
-注意：几乎消耗完能量后再跳上水母会更容易完成任务哦
- 今日推荐：阔腿裤和归巢季四款斗篷搭配https://ds.163.com/feed/6b0497cd9a24a1198df8fba3/?utm_content=f_ma75.jl.jlctPT.top.fg6ywd&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务·在水母上恢复能量
+【荧光小菇】
+小贴士：旅人们跳到荧光小菇上可补充能量
+(能量几乎消耗完时再跳上去会更容易完成每日任务哦)
+地点：荧光小菇是生长在雨林的植物。
+特性：荧光小菇呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。
+ 今日推荐：缀珠礼服20套染色穿搭参考https://ds.163.com/feed/6adf9b60446a4f1a707246c6/?utm_content=f_ma75.jl.jlctPT.top.jz9w5q&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=荧光小菇
 
 
-![水母位置-1](assets/daily/20ab602b08dc7bbc7543ab9722ee19e18399a0dd0b5587adf7124559fa82a2cd.png)
-![水母位置-2](assets/daily/4c6c0134eed11351ab03141b2daf425342114c7fa8ba18479c9e93a5255485b8.png)
+![荧光小菇-1](assets/daily/147bcbe5c9be71e5ae7b40c8e83a8e312a6a268bae0b8c5ae84f3df1032018ea.png)
 
 ---
 
