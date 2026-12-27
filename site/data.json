@@ -1,30 +1,42 @@
 {
-  "date": "2026-12-26",
-  "updatedAt": "2026-12-26T12:38:51.003312+08:00",
+  "date": "2026-12-27",
+  "updatedAt": "2026-12-27T12:23:17.009562+08:00",
   "tasks": [
     {
       "number": 1,
-      "text": "和朋友击掌"
+      "text": "在霞光城上层冥想"
     },
     {
       "number": 2,
-      "text": "掀翻5只螃蟹"
+      "text": "在荧光小菇旁回复能量"
     },
     {
       "number": 3,
-      "text": "向一位玩家招手"
+      "text": "点亮一位玩家"
     },
     {
       "number": 4,
-      "text": "在荧光森林捕捉浮动的光点"
+      "text": "帮助鸣谢收藏家"
     }
   ],
   "weather": {
-    "text": "天气播报：今日无碎片降落",
+    "text": "天气播报：今日将会有灼热碎片坠落在星光沙漠一隅",
     "images": [
       {
-        "src": "assets/daily/e3610120e39f1752b2c247d3aa8336e301b850fd374ca3d1842580c96d5ee785.jpg",
-        "source": "https://ok.166.net/gameyw-gbox/bot/205/20221101/534c7f4482ac7c48c50e80d86cf4ad8831bc81ea.jpg"
+        "src": "assets/daily/836042c83214451b67bd74d407db578085552d453acfaf27f365dfdaad65d6ce.jpg",
+        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220919/d669cf3648f9e25733cb9e7b658dcddb62f5c44c.jpg"
+      },
+      {
+        "src": "assets/daily/db95520b926aed1525f5ee341524e8045ad4d8899d4fb4cbb185529927f78664.jpg",
+        "source": "https://ok.166.net/gameyw-gbox/bot/205/20260721/0396adfd3e328896061630c017d8239b427b03cf.jpg"
+      },
+      {
+        "src": "assets/daily/defbe5f0978d77a3c3da2415cc6f63786bc4e6535be5b41d89994aae649c0331.png",
+        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220825/a7df7126fe49a6cd5e7410e0b45e611eb2874910.png"
+      },
+      {
+        "src": "assets/daily/3aac008fc33c8322f34a3721d703c1c40ecc66655a43fe357c2a6c54969079d9.jpg",
+        "source": "https://ok.166.net/gameyw-gbox/bot/205/20221125/cf86416e9cf3803c0c0d16990294a5e3fdf74915.jpg"
       }
     ]
   },
@@ -38,33 +50,40 @@
   },
   "details": [
     {
-      "keyword": "掀螃蟹攻略",
-      "title": "掀螃蟹攻略",
-      "text": "【掀螃蟹】\n在螃蟹周围长按角色，发出呐喊，即可掀翻周围的螃蟹哦。\n走近被掀翻的螃蟹，会出现小图标，点击就可以抓起螃蟹啦~\n 今日推荐：时尚蓬松外套，8套穿搭参考https://ds.163.com/feed/6b1072b641ead96191ad12f9/?utm_content=f_ma75.jl.jlctPT.top.51x5bx&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=掀螃蟹攻略",
-      "images": []
-    },
-    {
-      "keyword": "荧光森林捕捉光点",
-      "title": "每日任务-在荧光森林捕捉浮动的光点",
-      "text": "【在荧光森林捕捉浮动的光点】\n1.进入雨林后，一路往前，前往静谧庭院\n2.直走穿过静谧庭院，即可到达荧光森林\n3.到达荧光森林，能看到天空上浮动的光点，触碰后可捕捉光点\n小精灵提醒您：\n1、旅人们收集时请万分小心，护佑心火\n2、需要收集三个光点\n3、在收集过程中若光点消失，旅人可尝试重新进入地图\n图片指引：\n 今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务-在荧光森林捕捉浮动的光点 ",
+      "keyword": "霞光城上层冥想",
+      "title": "每日任务－在霞光城上层冥想",
+      "text": "【每日任务－在霞光城上层冥想】\n任务：在霞光城上层冥想\n位置：霞光城－飞行赛道入口前的平台\n步骤：通过霞谷溜冰场左侧的入口进入霞光城，在飞行赛道入口前的平台上即可看到\n视频指引：\nhttps://ok.166.net/gameyw-gbox/bot/205/20260824/83612bb6187b4f2a72c6b45eecd20c2811d16e23.mp4\n 今日推荐：珍珠村的两种新玩法你都解锁了吗？https://ds.163.com/feed/6b10ec5f7e55247b7d8702b4/?utm_content=f_ma75.jl.jlctPT.top.yjxppx&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－在霞光城上层冥想",
       "images": [
         {
-          "src": "assets/daily/b487f910a0d17d524e2d3e99f833ac8bda3bafd52cb7e2aae830c7b469a469fa.jpg",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/a122dac44b4f4a49337ac4c3d5d83b4172a025c1.jpg"
+          "src": "assets/daily/d908173baa71ba53d0830334801d8257824499d025ab002eaab66594c6022af3.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220830/ec97ceeef2392122f263e9c25899fe11be2f92ab.jpg"
         },
         {
-          "src": "assets/daily/cd2dd76b6ded4b61094bc61ee776b783c3c2f654401750e89feea5ad50fe5fe0.jpg",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/7423905c39f2e422094cda30be7176b9433b52e7.jpg"
+          "src": "assets/daily/3497a83cde98b7736ec061e394e45bfc1d84f75859464425f261c271c6c63d0d.jpg",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/26a1c7103709cd47696cbfbed09a950a8c63bd6c.jpg"
         },
         {
-          "src": "assets/daily/8e48eadbeb19cbed66d5d3f80eda1af4eb4d04e96d664804b0a4b39149f3763e.jpg",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/3329a0411babffaf0b82199cd5021e68cef4d080.jpg"
-        },
-        {
-          "src": "assets/daily/3a22f035aba8031d801bd704f686c693dae8ff3df9cdcb4a22330f607f0b03db.jpg",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20260330/9145551acd5079db91a7eb0dbee8441f9a3f78f6.jpg"
+          "src": "assets/daily/01df087b8a0c230a661c7bd2bf1df350abe86654ea1d97ac0508509b30bb3db9.png",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20211026/57e513d11bbd8beb770b00b955b4ec435510b3b7.png"
         }
       ]
+    },
+    {
+      "keyword": "荧光小菇",
+      "title": "荧光小菇",
+      "text": "【荧光小菇】\n小贴士：旅人们跳到荧光小菇上可补充能量\n(能量几乎消耗完时再跳上去会更容易完成每日任务哦)\n地点：荧光小菇是生长在雨林的植物。\n特性：荧光小菇呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。\n 今日推荐：缀珠礼服20套染色穿搭参考https://ds.163.com/feed/6adf9b60446a4f1a707246c6/?utm_content=f_ma75.jl.jlctPT.top.jz9w5q&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=荧光小菇",
+      "images": [
+        {
+          "src": "assets/daily/147bcbe5c9be71e5ae7b40c8e83a8e312a6a268bae0b8c5ae84f3df1032018ea.png",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20211205/799988a2425b13ce77b2dbd34944e1bebe50c5ba.png"
+        }
+      ]
+    },
+    {
+      "keyword": "鸣谢收藏家任务",
+      "title": "鸣谢收藏家任务",
+      "text": "【每日任务－帮助鸣谢收藏家】\n请旅人先查看接到的任务名称，然后在下方选择对应指南\n在圣岛找到鸣谢收藏家　｜　鸣谢收藏家在云巢需要帮助\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在圣岛找到鸣谢收藏家；\n2、若旅人之前已收集过该先祖，任务会显示为：鸣谢收藏家在云巢需要帮助。\n 今日推荐：阔腿裤和归巢季四款斗篷搭配https://ds.163.com/feed/6b0497cd9a24a1198df8fba3/?utm_content=f_ma75.jl.jlctPT.top.fg6ywd&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=鸣谢收藏家任务 ",
+      "images": []
     },
     {
       "keyword": "季节蜡烛探索指南",
