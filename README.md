@@ -22,25 +22,25 @@
 ---
 
 <!-- DAILY_TASK_START -->
-## 📅 2026年12月28日 每日任务
+## 📅 2026年12月29日 每日任务
 
-> 最后更新: 2026年12月28日 12:50:42 (北京时间)
+> 最后更新: 2026年12月29日 13:57:29 (北京时间)
 
 ### 🎯 今日旅行指南
 
 ```
 【今日旅行指南】
-1. 向一位玩家招手
-2. 拾起一只螃蟹
-3. 和陌生人一起坐在长凳上
-4. 帮助焦虑渔夫
+1. 在禁阁第二层冥想
+2. 接受一位朋友的礼物
+3. 收集30点烛火
+4. 向一位朋友招手
 ```
 
 ### 🌤️ 天气预报
 
 天气播报：今日无碎片降落
 
-![天气预报](assets/daily/12c9e745db22dbf0564819f4d3a6eb86a6567fb8ecacd9e97833e26ddb740785.jpg)
+![天气预报](assets/daily/0788e49012847d24e4cc0a91c2331e8cf29de6ac0238b241feb2b9322d111d7f.jpg)
 
 
 ### 📅 本月日历
@@ -51,27 +51,20 @@
 ### 📖 任务详细攻略
 
 
-#### 📍 掀螃蟹攻略
+#### 📍 在禁阁第二层冥想
 
-【掀螃蟹】
-在螃蟹周围长按角色，发出呐喊，即可掀翻周围的螃蟹哦。
-走近被掀翻的螃蟹，会出现小图标，点击就可以抓起螃蟹啦~
- 今日推荐：时尚蓬松外套，8套穿搭参考https://ds.163.com/feed/6b1072b641ead96191ad12f9/?utm_content=f_ma75.jl.jlctPT.top.51x5bx&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=掀螃蟹攻略
+【每日任务－在禁阁第二层冥想】
+位置：禁阁－禁阁二层
+指引：
+进入禁阁后，往前走，通过机关电梯一路向上
+视频指引：
+https://ok.166.net/gameyw-gbox/bot/205/20260722/67631bde6eb6480f54ffa25bad3023e215ae511e.mp4
+ 今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=在禁阁第二层冥想
 
 
----
-
-
-#### 📍 每日任务－帮助焦虑渔夫
-
-【每日任务－帮助焦虑渔夫】
-请旅人先查看接到的任务名称，然后在下方选择对应指南
-在藏宝岛礁找到焦虑渔夫　｜　焦虑渔夫在藏宝岛礁需要帮助
-小精灵提示：
-1、若旅人从未收集过该先祖，任务会显示为：在藏宝岛礁找到焦虑渔夫；
-2、若旅人之前已收集过该先祖，任务会显示为：焦虑渔夫在藏宝岛礁需要帮助
- 今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－帮助焦虑渔夫
-
+![禁阁二层冥想-1](assets/daily/a7be00338373f6ee951f5ffb5fe15c7fff16e05db0e3696edd142a98d33e3644.jpg)
+![禁阁二层冥想-2](assets/daily/fc0612a709d4d337b69b8267bdfe095248e7f7cf5490a90b4692e72fdec20af5.jpg)
+![禁阁二层冥想-3](assets/daily/b1d44a076939ac1f89bf413fe42e023a51f9ca7f5cb8cdcf4be26dc72960583e.jpg)
 
 ---
 
