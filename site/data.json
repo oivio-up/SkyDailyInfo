@@ -1,30 +1,38 @@
 {
-  "date": "2026-12-29",
-  "updatedAt": "2026-12-29T13:57:28.299188+08:00",
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T12:58:51.803750+08:00",
   "tasks": [
     {
       "number": 1,
-      "text": "在禁阁第二层冥想"
+      "text": "在蝴蝶平原的神坛旁冥想"
     },
     {
       "number": 2,
-      "text": "接受一位朋友的礼物"
+      "text": "净化10株黑暗植物"
     },
     {
       "number": 3,
-      "text": "收集30点烛火"
+      "text": "点燃20根蜡烛"
     },
     {
       "number": 4,
-      "text": "向一位朋友招手"
+      "text": "帮助翻滚捣蛋鬼"
     }
   ],
   "weather": {
-    "text": "天气播报：今日无碎片降落",
+    "text": "天气播报：今日将会有冷却碎片坠落在滑冰场",
     "images": [
       {
-        "src": "assets/daily/0788e49012847d24e4cc0a91c2331e8cf29de6ac0238b241feb2b9322d111d7f.jpg",
-        "source": "https://ok.166.net/gameyw-gbox/bot/205/20221030/45a836fd53a01f0049d6df0007d24e4447a963c2.jpg"
+        "src": "assets/daily/cfd9ff1ba1772574825eaccf6d9fff8f1a86f705825c45072a2093a28aea426e.jpg",
+        "source": "https://ok.166.net/gameyw-gbox/bot/205/20221009/2efa557bd9fa47eabc8d00b12ae1bbac3ca462ec.jpg"
+      },
+      {
+        "src": "assets/daily/1b83625df624b95d2d2ffbd72acdce8ddf85a1082755fa6d1f1aaca1a134246c.jpg",
+        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220830/ee5cea421441e2048cec8224df47545395f0433f.jpg"
+      },
+      {
+        "src": "assets/daily/9b07749a8bd739ac1b42c3e9bfcb8f169c42b7c1ccb8a8a544207ba17f93a1db.jpg",
+        "source": "https://ok.166.net/gameyw-gbox/bot/205/20220823/42abde1c99a5fda37d0ac9d78781664573e5c9cd.jpg"
       }
     ]
   },
@@ -38,23 +46,21 @@
   },
   "details": [
     {
-      "keyword": "禁阁二层冥想",
-      "title": "在禁阁第二层冥想",
-      "text": "【每日任务－在禁阁第二层冥想】\n位置：禁阁－禁阁二层\n指引：\n进入禁阁后，往前走，通过机关电梯一路向上\n视频指引：\nhttps://ok.166.net/gameyw-gbox/bot/205/20260722/67631bde6eb6480f54ffa25bad3023e215ae511e.mp4\n 今日推荐：渔网斗篷撞色搭配https://ds.163.com/feed/6b0bc954a9b3f049ca4ed913/?utm_content=f_ma75.jl.jlctPT.top.1elpe2&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=在禁阁第二层冥想",
+      "keyword": "蝴蝶平原冥想",
+      "title": "每日任务－在蝴蝶平原冥想",
+      "text": "【每日任务－在蝴蝶平原冥想】\n任务：在蝴蝶平原冥想\n位置：在云野－蝴蝶平原\n步骤：进入云野大厅后往下飞下即是蝴蝶平原，着陆后往前方跑即可看到\n 今日推荐：宴会节最推荐换的发型，怎么搭都好看https://ds.163.com/feed/6b31aae591089a6195efc431/?utm_content=f_ma75.jl.jlctPT.top.jd4gay&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－在蝴蝶平原冥想",
       "images": [
         {
-          "src": "assets/daily/a7be00338373f6ee951f5ffb5fe15c7fff16e05db0e3696edd142a98d33e3644.jpg",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220831/20a4fb20f4615c9d3351bf2631ef340765f6f410.jpg"
-        },
-        {
-          "src": "assets/daily/fc0612a709d4d337b69b8267bdfe095248e7f7cf5490a90b4692e72fdec20af5.jpg",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220831/f53298d258c0b0ab2cfb3acfa8376a8838591bb9.jpg"
-        },
-        {
-          "src": "assets/daily/b1d44a076939ac1f89bf413fe42e023a51f9ca7f5cb8cdcf4be26dc72960583e.jpg",
-          "source": "https://ok.166.net/gameyw-gbox/bot/205/20250726/aaf0f6bc1a998369768087a42240299737e856d5.jpg"
+          "src": "assets/daily/1d5849933312f908654aa186c0f6f34b896fed3b3e0d855840c292f7ac1f0b7e.png",
+          "source": "https://ok.166.net/gameyw-gbox/bot/205/20220502/5dd684639655645e800930ca7e1d8a540088eed3.png"
         }
       ]
+    },
+    {
+      "keyword": "翻滚捣蛋鬼任务",
+      "title": "每日任务－帮助翻滚捣蛋鬼",
+      "text": "【每日任务－帮助翻滚捣蛋鬼】\n请旅人先查看接到的任务名称，然后在下方选择对应指南\n在远古码头找到翻滚捣蛋鬼　｜　翻滚捣蛋鬼在幽光山洞需要帮助\n小精灵提示：\n1、若旅人从未收集过该先祖，任务会显示为：在远古码头找到翻滚捣蛋鬼；\n2、若旅人之前已收集过该先祖，任务会显示为：翻滚捣蛋鬼在幽光山洞需要帮助",
+      "images": []
     },
     {
       "keyword": "季节蜡烛探索指南",
