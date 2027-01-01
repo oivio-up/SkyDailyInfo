@@ -22,18 +22,18 @@
 ---
 
 <!-- DAILY_TASK_START -->
-## 📅 2026年12月31日 每日任务
+## 📅 2027年01月01日 每日任务
 
-> 最后更新: 2026年12月31日 13:01:28 (北京时间)
+> 最后更新: 2027年01月01日 13:25:38 (北京时间)
 
 ### 🎯 今日旅行指南
 
 ```
 【今日旅行指南】
-1. 点亮一位玩家
-2. 向一位玩家招手
-3. 和陌生人一起坐在长凳上
-4. 在雨林神殿的栖光雨坛旁冥想
+1. 向一位玩家鞠躬
+2. 在水母上回复能量
+3. 接受一位朋友的礼物
+4. 帮助健忘说书人
 ```
 
 ### 🌤️ 天气预报
@@ -51,22 +51,31 @@
 ### 📖 任务详细攻略
 
 
-#### 📍 每日任务－在雨林的神庙内冥想
+#### 📍 每日任务·在水母上恢复能量
 
-【每日任务－在雨林的神庙内冥想】
-任务：在雨林的神庙内冥想
-位置：在雨林－终点图树后方
-步骤：进入雨林的终点图后，往前走一点点，在右方的树后面
-视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260807/410e964288fbbe080f632e3f905af0922b15e866.mp4
- 今日推荐：宴会节代币斗篷8套穿搭参考～https://ds.163.com/feed/6b2cb87f5ba6f344b72050e6/?utm_content=f_ma75.jl.jlctPT.top.ftcdg8&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－在雨林的神庙内冥想
+【每日任务－在水母上恢复能量】
+位置：密林遗迹(水母图)
+步骤：密林遗迹后往前飞，来到终点图前的雨亭，点亮蜡烛即可召唤出一排水母
+注意：几乎消耗完能量后再跳上水母会更容易完成任务哦
+ 今日推荐：宴会节最推荐换的发型，怎么搭都好看https://ds.163.com/feed/6b31aae591089a6195efc431/?utm_content=f_ma75.jl.jlctPT.top.jd4gay&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务·在水母上恢复能量
 
 
-![雨林神庙冥想-1](assets/daily/b487f910a0d17d524e2d3e99f833ac8bda3bafd52cb7e2aae830c7b469a469fa.jpg)
-![雨林神庙冥想-2](assets/daily/cd2dd76b6ded4b61094bc61ee776b783c3c2f654401750e89feea5ad50fe5fe0.jpg)
-![雨林神庙冥想-3](assets/daily/3ca3e241224ea2a4b784aaab7da9f10d23a0aa520b159e7553d7ea1b0716cb64.jpg)
-![雨林神庙冥想-4](assets/daily/ac7ba5f9f47bc2d7a123ccd6004e335b265ebffff9cb08e6489b31dafe8d693d.jpg)
-![雨林神庙冥想-5](assets/daily/a01081dc2333b6490ac3c1e9b02f2ee69eb3992e3fffe549c47c6fec650bbce2.jpg)
-![雨林神庙冥想-6](assets/daily/c4ea79bbe49bb6effc22af35879bfa4a738b50f45205f2edbb4845050f646916.png)
+![水母位置-1](assets/daily/20ab602b08dc7bbc7543ab9722ee19e18399a0dd0b5587adf7124559fa82a2cd.png)
+![水母位置-2](assets/daily/4c6c0134eed11351ab03141b2daf425342114c7fa8ba18479c9e93a5255485b8.png)
+
+---
+
+
+#### 📍 每日任务－帮助健忘说书人
+
+【每日任务－帮助健忘说书人】
+请旅人先查看接到的任务名称，然后在下方选择对应指南
+在圆梦村剧场找到健忘说书人　｜　健忘说书人在圆梦村需要帮忙
+小精灵提示：
+1、若旅人从未收集过该先祖，任务会显示为：在圆梦村剧场找到健忘说书人；
+2、若旅人之前已收集过该先祖，任务会显示为：健忘说书人在在圆梦村需要帮忙
+ 今日推荐：珍珠季水手服穿搭推荐https://ds.163.com/feed/6adc445c41ead961916265bd/?utm_content=f_ma75.jl.jlctPT.top.vvmmbt&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－帮助健忘说书人
+
 
 ---
 
