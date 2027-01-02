@@ -22,25 +22,31 @@
 ---
 
 <!-- DAILY_TASK_START -->
-## 📅 2027年01月01日 每日任务
+## 📅 2027年01月02日 每日任务
 
-> 最后更新: 2027年01月01日 13:25:38 (北京时间)
+> 最后更新: 2027年01月02日 12:53:33 (北京时间)
 
 ### 🎯 今日旅行指南
 
 ```
 【今日旅行指南】
-1. 向一位玩家鞠躬
-2. 在水母上回复能量
-3. 接受一位朋友的礼物
-4. 帮助健忘说书人
+1. 在黑水港湾的沉船上冥想
+2. 收集30点烛火
+3. 在荧光小菇旁回复能量
+4. 帮助笨拙水手
 ```
 
 ### 🌤️ 天气预报
 
-天气播报：今日无碎片降落
+天气播报：大部分地区地区夜间晴朗，星光沙漠一隅将会有灼热碎片降落
 
-![天气预报](assets/daily/e3610120e39f1752b2c247d3aa8336e301b850fd374ca3d1842580c96d5ee785.jpg)
+![天气预报](assets/daily/2aa91c91e2ea0604a2cb2bcc4741f47370581c4add3e19c546f39a626744f073.jpg)
+
+![天气预报](assets/daily/fdace23becd3ce6fc32d42fcfc02e805f1340e4100dc4c1006af49d24051fc57.jpg)
+
+![天气预报](assets/daily/defbe5f0978d77a3c3da2415cc6f63786bc4e6535be5b41d89994aae649c0331.png)
+
+![天气预报](assets/daily/3aac008fc33c8322f34a3721d703c1c40ecc66655a43fe357c2a6c54969079d9.jpg)
 
 
 ### 📅 本月日历
@@ -51,30 +57,49 @@
 ### 📖 任务详细攻略
 
 
-#### 📍 每日任务·在水母上恢复能量
+#### 📍 每日任务－在黑水港湾的沉船上冥想
 
-【每日任务－在水母上恢复能量】
-位置：密林遗迹(水母图)
-步骤：密林遗迹后往前飞，来到终点图前的雨亭，点亮蜡烛即可召唤出一排水母
-注意：几乎消耗完能量后再跳上水母会更容易完成任务哦
- 今日推荐：宴会节最推荐换的发型，怎么搭都好看https://ds.163.com/feed/6b31aae591089a6195efc431/?utm_content=f_ma75.jl.jlctPT.top.jd4gay&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务·在水母上恢复能量
+【每日任务－在黑水港湾的沉船上冥想】
+任务：在黑水港湾的沉船上冥想
+位置：暮土黑水港湾(沉船图)－沉船里
+步骤：进入暮土后在第二个地图进入黑水港湾，前往沉船里即可找到冥想点
+视频指引：https://ok.166.net/gameyw-gbox/bot/205/20260721/cd37ce37b98f363f10a57461122962012528eab5.mp4
+ 今日推荐：宴会节代币斗篷8套穿搭参考～https://ds.163.com/feed/6b2cb87f5ba6f344b72050e6/?utm_content=f_ma75.jl.jlctPT.top.ftcdg8&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－在黑水港湾的沉船上冥想
 
 
-![水母位置-1](assets/daily/20ab602b08dc7bbc7543ab9722ee19e18399a0dd0b5587adf7124559fa82a2cd.png)
-![水母位置-2](assets/daily/4c6c0134eed11351ab03141b2daf425342114c7fa8ba18479c9e93a5255485b8.png)
+![黑水港湾冥想-1](assets/daily/e25afa36ad0a8481440cbbee6174d6fd2d004e20d4cf0fe0ea4d76bbb00eb0e9.jpg)
+![黑水港湾冥想-2](assets/daily/f49c70413b5012328b63571b483d16723d058ec1a4e2e2d04607a6c7a399a162.jpg)
+![黑水港湾冥想-3](assets/daily/0d30ee6148f514d232d51b9f30eaa837bc622c50b11a1699bdd87a1925811838.jpg)
+![黑水港湾冥想-4](assets/daily/b078109a4eebbf532421c3d5484a1749a3c7b4fd8213920f097a11469a7accb4.jpg)
+![黑水港湾冥想-5](assets/daily/8b49a37381c37c0b477392b61063fe725fdeb4a6b8905fafaee79aa44386cdb7.png)
 
 ---
 
 
-#### 📍 每日任务－帮助健忘说书人
+#### 📍 荧光小菇
 
-【每日任务－帮助健忘说书人】
+【荧光小菇】
+小贴士：旅人们跳到荧光小菇上可补充能量
+(能量几乎消耗完时再跳上去会更容易完成每日任务哦)
+地点：荧光小菇是生长在雨林的植物。
+特性：荧光小菇呈半透明状态并且会发光，旅人们站在荧光蘑菇上可以悬浮起来，极容易辨认。
+ 今日推荐：宴会节穿搭推荐合集https://ds.163.com/feed/6b23689b388ebf7598e3f479/?utm_content=f_ma75.jl.jlctPT.top.5mcycw&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=荧光小菇
+
+
+![荧光小菇-1](assets/daily/147bcbe5c9be71e5ae7b40c8e83a8e312a6a268bae0b8c5ae84f3df1032018ea.png)
+
+---
+
+
+#### 📍 每日任务－帮助笨拙水手
+
+【每日任务－帮助笨拙水手】
 请旅人先查看接到的任务名称，然后在下方选择对应指南
-在圆梦村剧场找到健忘说书人　｜　健忘说书人在圆梦村需要帮忙
+在藏宝岛礁找到笨拙水手　｜　笨拙水手在藏宝岛礁需要帮助
 小精灵提示：
-1、若旅人从未收集过该先祖，任务会显示为：在圆梦村剧场找到健忘说书人；
-2、若旅人之前已收集过该先祖，任务会显示为：健忘说书人在在圆梦村需要帮忙
- 今日推荐：珍珠季水手服穿搭推荐https://ds.163.com/feed/6adc445c41ead961916265bd/?utm_content=f_ma75.jl.jlctPT.top.vvmmbt&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－帮助健忘说书人
+1、若旅人从未收集过该先祖，任务会显示为：在藏宝岛礁找到笨拙水手；
+2、若旅人之前已收集过该先祖，任务会显示为：笨拙水手在藏宝岛礁需要帮助
+ 今日推荐：宴会节代币斗篷8套穿搭参考～https://ds.163.com/feed/6b2cb87f5ba6f344b72050e6/?utm_content=f_ma75.jl.jlctPT.top.ftcdg8&utm_term=wyds_dl_jl_sky3_5cb546a0d5456870b97d9424&utm_bothash=ma75_bot_367bc25a42d1935a6e04c90df3bd91be&q=每日任务－帮助笨拙水手
 
 
 ---
